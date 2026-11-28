@@ -60,18 +60,69 @@ function tint(id) {
   return `hsl(${198 + (n % 14)} ${26 + (n % 10)}% ${34 + (n % 14)}%)`;
 }
 
-async function loadCatalog(cfg) {
-  // ESTANTE: carrega os livros diretamente da API Cloudflare.
-  if (cfg.source === 'estante') {
-    const r = await fetch(`${API_BASE}/api/books`, {
-      cache: 'no-cache'
-    });
+/* ---------- Catálogo com cache ----------
+   Antes, toda abertura de aba baixava o catálogo de novo (cache: 'no-cache') e só mostrava os livros depois disso.
+   Agora: memória (troca de abas = instantâneo) → localStorage (reabrir o app = instantâneo) → rede.
+   Se a cópia local tem mais de CAT_TTL, ela é mostrada na hora e atualizada em segundo plano (a grade se refaz só se algo mudou). */
+const CAT_TTL = 5 * 60e3;
+const CAT_KEY = (s) => `bd-cat2:${s}`;
+const memCat = new Map();   // source -> { t, raw, cat }
+const inflight = new Map(); // source -> Promise (evita pedidos repetidos ao mesmo catálogo)
 
-    if (!r.ok) {
-      throw new Error(`API HTTP ${r.status}`);
+const catalogUrl = (cfg) => (cfg.source === 'estante' ? `${API_BASE}/api/books` : `${cfg.dir}catalogo.json`);
+
+function readStored(source) {
+  try {
+    const v = JSON.parse(localStorage.getItem(CAT_KEY(source)));
+    return v && typeof v.raw === 'string' && typeof v.t === 'number' ? v : null;
+  } catch { return null; }
+}
+function writeStored(source, v) {
+  try { if (v.raw.length < 1.5e6) localStorage.setItem(CAT_KEY(source), JSON.stringify(v)); } catch { /* sem espaço ou sem storage: segue só com a memória */ }
+}
+
+async function fetchRaw(cfg) {
+  const r = await fetch(catalogUrl(cfg)); // cache HTTP normal (sem 'no-cache'): o navegador pode revalidar com ETag
+  if (!r.ok) throw new Error(`${cfg.source === 'estante' ? 'API ' : ''}HTTP ${r.status}`);
+  return r.text();
+}
+
+function refreshCatalog(cfg) {
+  const key = cfg.source;
+  let p = inflight.get(key);
+  if (!p) {
+    p = fetchRaw(cfg).then((raw) => {
+      const prev = memCat.get(key);
+      const same = prev && prev.raw === raw;
+      const v = { t: Date.now(), raw, cat: same ? prev.cat : parseCatalog(cfg, JSON.parse(raw)) };
+      memCat.set(key, v);
+      writeStored(key, { t: v.t, raw });
+      return { v, changed: !same };
+    }).finally(() => inflight.delete(key));
+    inflight.set(key, p);
+  }
+  return p;
+}
+
+async function getCatalog(cfg, { onFresh } = {}) {
+  const key = cfg.source;
+  let hit = memCat.get(key);
+  if (!hit) {
+    const s = readStored(key);
+    if (s) {
+      try { hit = { t: s.t, raw: s.raw, cat: parseCatalog(cfg, JSON.parse(s.raw)) }; memCat.set(key, hit); } catch { hit = null; }
     }
+  }
+  if (hit) {
+    if (Date.now() - hit.t > CAT_TTL) refreshCatalog(cfg).then(({ v, changed }) => { if (changed) onFresh?.(v.cat); }).catch(() => {});
+    return hit.cat;
+  }
+  return (await refreshCatalog(cfg)).v.cat;
+}
 
-    const data = await r.json();
+function parseCatalog(cfg, data) {
+  // ESTANTE: livros vindos da API Cloudflare.
+  if (cfg.source === 'estante') {
     const list = Array.isArray(data?.books) ? data.books : [];
 
     const books = list
@@ -145,15 +196,7 @@ async function loadCatalog(cfg) {
   }
 
   // OUTROS CATÁLOGOS: continuam no GitHub Pages.
-  const r = await fetch(`${cfg.dir}catalogo.json`, {
-    cache: 'no-cache'
-  });
-
-  if (!r.ok) {
-    throw new Error(`HTTP ${r.status}`);
-  }
-
-  const j = await r.json();
+  const j = data;
   const list = Array.isArray(j?.livros) ? j.livros : [];
 
   const ok = (p) =>
@@ -288,12 +331,20 @@ async function mountCatalog(root, tab, cfg) {
     grid
   );
 
-  let cat;
+  const hooks = {}; // preenchido mais abaixo: atualização em segundo plano do catálogo
+  const sources = cfg.source === 'adamastor' && !CLASSIC_TABS.some(([k]) => k === tab)
+    ? [cfg, CFG.acervo, CFG.literatura, CFG.estante] // a tela de Clássicos também reúne as outras fontes
+    : [cfg];
+  const parts = new Map(); // source -> livros
 
-  try {
-    cat = await loadCatalog(cfg);
-  } catch (error) {
-    console.error('Erro ao carregar catálogo:', error);
+  // Em paralelo (antes era uma fonte depois da outra): catálogos e livros já salvos no aparelho.
+  const savedP = refreshSaved();
+  const loaded = await Promise.allSettled(
+    sources.map((c) => getCatalog(c, { onFresh: (fresh) => hooks.fresh?.(c.source, fresh) }))
+  );
+
+  if (loaded[0].status === 'rejected') {
+    console.error('Erro ao carregar catálogo:', loaded[0].reason);
 
     grid.replaceWith(
       h('div', { class: 'empty small' },
@@ -319,31 +370,14 @@ async function mountCatalog(root, tab, cfg) {
     return;
   }
 
-  let books = cat.books;
+  const cat = loaded[0].value;
 
-  // A tela de Clássicos também reúne as outras fontes.
-  if (
-    cfg.source === 'adamastor' &&
-    !CLASSIC_TABS.some(([k]) => k === tab)
-  ) {
-    for (const extra of [
-      CFG.acervo,
-      CFG.literatura,
-      CFG.estante
-    ]) {
-      try {
-        books = [
-          ...books,
-          ...(await loadCatalog(extra)).books
-        ];
-      } catch (error) {
-        console.warn(
-          `Fonte indisponível: ${extra.source}`,
-          error
-        );
-      }
-    }
-  }
+  loaded.forEach((r, i) => {
+    if (r.status === 'fulfilled') parts.set(sources[i].source, r.value.books);
+    else console.warn(`Fonte indisponível: ${sources[i].source}`, r.reason);
+  });
+
+  let books = sources.flatMap((c) => parts.get(c.source) || []);
 
   async function refreshSaved() {
     st.saved = new Map(
@@ -352,6 +386,15 @@ async function mountCatalog(root, tab, cfg) {
         .map((b) => [b.classicId, b])
     );
   }
+
+  // Cada card é montado uma vez e reaproveitado em buscas/filtros (antes, cada letra digitada recriava todos).
+  const cards = new Map();
+  const ck = (c) => `${c._cfg?.source || cfg.source}:${c.id}`;
+  const getCard = (c) => {
+    let el = cards.get(ck(c));
+    if (!el) { el = card(c); cards.set(ck(c), el); }
+    return el;
+  };
 
   async function open(c) {
     if (!c.baixado) {
@@ -369,6 +412,7 @@ async function mountCatalog(root, tab, cfg) {
     if (st.busy.has(c.id)) return;
 
     st.busy.add(c.id);
+    cards.delete(ck(c));
     draw();
 
     try {
@@ -377,6 +421,7 @@ async function mountCatalog(root, tab, cfg) {
       location.hash = `#ler-${id}`;
     } catch (e) {
       st.busy.delete(c.id);
+      cards.delete(ck(c));
       draw();
 
       toast(
@@ -417,14 +462,18 @@ async function mountCatalog(root, tab, cfg) {
     let cover;
 
     if (c.baixado && c.capa && c.capa_ok !== false) {
+      // Capas carregam sob demanda (lazy) e fora do caminho crítico: os títulos aparecem primeiro, com a cor do livro de fundo.
       const img = h('img', {
         src: c.capa,
         alt: '',
         loading: 'lazy',
+        decoding: 'async',
+        fetchpriority: 'low',
         draggable: 'false',
       });
 
       cover = h('div', { class: 'cover' }, img);
+      cover.style.background = tint(c.id);
 
       img.addEventListener('error', () => {
         cover.replaceWith(ph());
@@ -530,6 +579,8 @@ async function mountCatalog(root, tab, cfg) {
 
                       await refreshSaved();
 
+                      cards.delete(ck(c));
+
                       draw();
 
                       toast(
@@ -557,9 +608,9 @@ async function mountCatalog(root, tab, cfg) {
       .filter(Boolean);
 
     return books.filter((b) => {
-      const hay = norm(
+      const hay = b._hay || (b._hay = norm(
         `${b.titulo} ${b.autor} ${b.genero} ${b.categoria} ${b.subcategoria || ''}`
-      );
+      ));
 
       const categoryMatches =
         !st.cat ||
@@ -572,6 +623,8 @@ async function mountCatalog(root, tab, cfg) {
       );
     });
   }
+
+  let drawId = 0;
 
   function draw() {
     const list = filtered();
@@ -621,9 +674,33 @@ async function mountCatalog(root, tab, cfg) {
                 h('p', {}, 'Nenhuma obra encontrada.')
               );
 
+    // Primeiro lote na hora; o resto entra em partes, sem travar a tela. Uma busca nova cancela o que faltava.
+    const id = ++drawId;
+    const FIRST = 36, CHUNK = 48;
+
     grid.replaceChildren(
-      ...(list.length ? list.map(card) : [none])
+      ...(list.length ? list.slice(0, FIRST).map(getCard) : [none])
     );
+
+    let i = FIRST;
+
+    const more = () => {
+      if (id !== drawId || i >= list.length) return;
+
+      const frag = document.createDocumentFragment();
+
+      for (const c of list.slice(i, i + CHUNK)) frag.append(getCard(c));
+
+      i += CHUNK;
+      grid.append(frag);
+
+      if (i < list.length) {
+        if (window.requestIdleCallback) requestIdleCallback(more, { timeout: 250 });
+        else setTimeout(more, 16);
+      }
+    };
+
+    if (list.length > FIRST) setTimeout(more, 0);
   }
 
   const search = h('input', {
@@ -658,7 +735,7 @@ async function mountCatalog(root, tab, cfg) {
 
     clear.hidden = !st.query;
 
-    draw();
+    draw(); // barato: os cards são reaproveitados e o texto de busca já está normalizado
   });
 
   bar.append(
@@ -672,11 +749,15 @@ async function mountCatalog(root, tab, cfg) {
     )
   );
 
-  // Filtros por categoria e subcategoria na Estante.
-  if (
-    ['estante', 'acervo', 'literatura'].includes(cfg.source) &&
-    books.length
-  ) {
+  // Filtros por categoria e subcategoria na Estante (refeitos se o catálogo mudar em segundo plano).
+  let chipsEl = null;
+
+  function buildChips() {
+    chipsEl?.remove();
+    chipsEl = null;
+
+    if (!(['estante', 'acervo', 'literatura'].includes(cfg.source) && books.length)) return;
+
     const values = new Set();
 
     for (const b of books) {
@@ -690,6 +771,8 @@ async function mountCatalog(root, tab, cfg) {
         values.add(b.genero);
       }
     }
+
+    if (st.cat && !values.has(st.cat) && !CLASSIC_TABS.some(([, l]) => l === st.cat)) st.cat = '';
 
     const cats = ['', ...values];
 
@@ -729,8 +812,20 @@ async function mountCatalog(root, tab, cfg) {
       )
     );
 
+    chipsEl = chips;
     bar.append(chips);
   }
+
+  buildChips();
+
+  // Catálogo atualizado em segundo plano: só refaz a tela se algo mudou.
+  hooks.fresh = (source, fresh) => {
+    parts.set(source, fresh.books);
+    books = sources.flatMap((c) => parts.get(c.source) || []);
+    cards.clear();
+    buildChips();
+    draw();
+  };
 
   if (cat.info?.licenca) {
     root.append(
@@ -742,7 +837,7 @@ async function mountCatalog(root, tab, cfg) {
     );
   }
 
-  await refreshSaved();
+  await savedP;
 
   draw();
 }
