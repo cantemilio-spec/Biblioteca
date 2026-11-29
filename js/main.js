@@ -5,20 +5,24 @@ import { mountSettings } from './settings-view.js';
 import { mountReader } from './reader.js';
 import { mountStats } from './stats-view.js';
 import { mountCollections } from './collections.js';
-import { mountClassics, mountEstante, mountAcervo, mountLiteratura } from './classics.js';
+import { mountTodos, mountShelf, mountCategorias, mountFavoritos, mountRecentes } from './hub.js';
 import { showWelcome } from './welcome.js';
 import { mountPainel } from './painel.js';
 import { startCovers } from './capas.js';
 
 const ROUTES = {
   inicio: { label: 'Início', icon: 'home', mount: (el) => mountLibrary(el, { home: true }) },
-  biblioteca: { label: 'Biblioteca', icon: 'book', href: '#classicos', mount: (el) => mountLibrary(el) }, // o menu abre em "Disponíveis"; esta tela é "Meus livros"
-  favoritos: { mount: (el) => mountLibrary(el, { onlyFavorites: true }), navKey: 'biblioteca' }, // atalho; na barra fica em "Biblioteca"
-  estante: { mount: (el) => mountEstante(el), navKey: 'biblioteca' },
-  acervo: { mount: (el) => mountAcervo(el), navKey: 'biblioteca' },
-  literatura: { mount: (el) => mountLiteratura(el), navKey: 'biblioteca' },
-  classicos: { mount: (el, arg) => mountClassics(el, arg), navKey: 'biblioteca' }, // abas dentro da Biblioteca (#classicos-br/pt/in)
-  colecoes: { mount: (el) => mountCollections(el), navKey: 'biblioteca' },
+  biblioteca: { mount: (el) => mountLibrary(el), navKey: 'todos' }, // "Meus arquivos": livros importados pelo leitor (gestão completa)
+  todos: { label: 'Biblioteca', icon: 'book', href: '#todos', mount: (el) => mountTodos(el) }, // Todos os livros
+  estante: { mount: (el) => mountShelf(el), navKey: 'todos' },
+  categorias: { mount: (el) => mountCategorias(el), navKey: 'todos' },
+  favoritos: { mount: (el) => mountFavoritos(el), navKey: 'todos' },
+  recentes: { mount: (el) => mountRecentes(el), navKey: 'todos' },
+  // endereços antigos continuam funcionando e levam à lista unificada
+  acervo: { mount: (el) => mountTodos(el), navKey: 'todos' },
+  literatura: { mount: (el) => mountTodos(el), navKey: 'todos' },
+  classicos: { mount: (el) => mountTodos(el), navKey: 'todos' },
+  colecoes: { mount: (el) => mountCollections(el), navKey: 'todos' },
   importacao: { mount: (el) => mountPainel(el), navKey: 'configuracoes' }, // painel de acompanhamento (aberto pelos Ajustes)
   estatisticas: { label: 'Estatísticas', icon: 'chart', mount: (el) => mountStats(el) },
   configuracoes: { label: 'Ajustes', icon: 'sliders', mount: (el) => mountSettings(el) },

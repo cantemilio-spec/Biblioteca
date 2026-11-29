@@ -1,11 +1,10 @@
-// Abas da Biblioteca: Meus livros, Coleções e as categorias dos Clássicos da Literatura (cada uma é uma tela própria).
+// Abas da Biblioteca: Todos os livros, Estante (pessoal), Categorias, Favoritos e Recentes.
 import { h } from './ui.js';
 
 export const CLASSIC_TABS = [['br', 'Literatura brasileira'], ['pt', 'Literatura portuguesa'], ['in', 'Clássicos internacionais']];
-// A Biblioteca abre em "Disponíveis" (todos os livros que dá para ler agora); "Meus livros" são os importados pelo próprio leitor.
-const TABS = [['todos', 'Disponíveis', '#classicos'], ...CLASSIC_TABS.map(([k, l]) => [k, l, `#classicos-${k}`]), ['acervo', 'Acervo', '#acervo'], ['literatura', 'Internacional', '#literatura'], ['estante', 'Estante', '#estante'], ['meus', 'Meus livros', '#biblioteca'], ['colecoes', 'Coleções', '#colecoes']];
+const TABS = [['todos', 'Todos os livros', '#todos'], ['estante', 'Estante', '#estante'], ['categorias', 'Categorias', '#categorias'], ['favoritos', 'Favoritos', '#favoritos'], ['recentes', 'Recentes', '#recentes']];
 
-// Livros vindos de catálogos do projeto (Clássicos e Estante): ficam fora de "Meus livros" e das Coleções.
+// Livros vindos de catálogos do projeto (Clássicos, Acervo, Internacional e Estante na nuvem): ficam fora de "Meus arquivos" e das Coleções.
 export const isCatalogBook = (b) => b?.source === 'adamastor' || b?.source === 'estante' || b?.source === 'acervo' || b?.source === 'literatura';
 
 export function libTabs(active) {

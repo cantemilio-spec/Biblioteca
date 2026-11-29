@@ -11,7 +11,7 @@ export const CLASSICS_SOURCE = 'adamastor';
 
 const API_BASE = 'https://boto-azul-api.cant-emilio.workers.dev';
 
-const CFG = {
+export const CFG = {
   adamastor: {
     source: 'adamastor',
     dir: 'public/books/adamastor/',
@@ -50,7 +50,7 @@ const CATEGORY_NAMES = {
   'literatura-internacional': 'Literatura internacional',
 };
 
-function tint(id) {
+export function tint(id) {
   let n = 0;
 
   for (const c of id) {
@@ -104,7 +104,7 @@ function refreshCatalog(cfg) {
   return p;
 }
 
-async function getCatalog(cfg, { onFresh } = {}) {
+export async function getCatalog(cfg, { onFresh } = {}) {
   const key = cfg.source;
   let hit = memCat.get(key);
   if (!hit) {
