@@ -67,6 +67,25 @@ export function setCoverIfMissing(id, blob, source) {
   });
 }
 
+
+/* ---------- capas de obras do catálogo (ainda não baixadas): registro "cat:<chave>" no mesmo armazém de capas ---------- */
+const CAT = 'cat:';
+const catChanged = () => { try { window.dispatchEvent(new Event('bd:covers')); } catch { /* sem window */ } };
+/** Chaves (sem prefixo) das capas de catálogo guardadas no aparelho. Não lê as imagens. */
+export const catCoverKeys = () => tx('covers', 'readonly', async (c) => (await wrap(c.getAllKeys(IDBKeyRange.bound(CAT, `${CAT}\uffff`)))).map((k) => String(k).slice(CAT.length)));
+export const getCatCover = (key) => get('covers', CAT + key);
+/** Grava a capa de uma obra do catálogo. Sem `replace`, NUNCA troca uma capa existente. Devolve true se gravou. */
+export async function setCatCover(key, blob, source, { replace = false } = {}) {
+  const ok = await tx('covers', 'readwrite', async (c) => {
+    if (!replace && (await wrap(c.get(CAT + key)))) return false;
+    c.put({ id: CAT + key, blob, source, updatedAt: Date.now() });
+    return true;
+  });
+  if (ok) catChanged();
+  return ok;
+}
+export async function delCatCover(key) { await del('covers', CAT + key); catChanged(); }
+
 /** Avisa serviços internos (ex.: busca automática de capas) que a biblioteca mudou. */
 const changed = () => { try { window.dispatchEvent(new Event('bd:library')); } catch { /* sem window */ } };
 

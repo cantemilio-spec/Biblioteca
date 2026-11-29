@@ -40,7 +40,7 @@ export function mountLibrary(root, { onlyFavorites = false, home = false } = {})
     if (st.collection && !st.collections.some((c) => c.id === st.collection)) st.collection = ''; // coleção apagada
     const covers = await db.getAll('covers');
     st.coverUrls.forEach((u) => URL.revokeObjectURL(u));
-    st.coverUrls = new Map(covers.map((c) => [c.id, URL.createObjectURL(c.blob)]));
+    st.coverUrls = new Map(covers.filter((c) => !String(c.id).startsWith('cat:')).map((c) => [c.id, URL.createObjectURL(c.blob)]));
     st.selected = new Set([...st.selected].filter((id) => st.books.some((b) => b.id === id)));
     render();
   }

@@ -8,6 +8,7 @@ import { mountCollections } from './collections.js';
 import { mountTodos, mountShelf, mountCategorias, mountFavoritos, mountRecentes } from './hub.js';
 import { showWelcome } from './welcome.js';
 import { mountPainel } from './painel.js';
+import { mountCapas } from './capas-ger.js';
 import { startCovers } from './capas.js';
 
 const ROUTES = {
@@ -23,6 +24,7 @@ const ROUTES = {
   literatura: { mount: (el) => mountTodos(el), navKey: 'todos' },
   classicos: { mount: (el) => mountTodos(el), navKey: 'todos' },
   colecoes: { mount: (el) => mountCollections(el), navKey: 'todos' },
+  capas: { mount: (el) => mountCapas(el), navKey: 'configuracoes' }, // Gerenciador de Capas (aberto pelos Ajustes e pela Biblioteca)
   importacao: { mount: (el) => mountPainel(el), navKey: 'configuracoes' }, // painel de acompanhamento (aberto pelos Ajustes)
   estatisticas: { label: 'Estatísticas', icon: 'chart', mount: (el) => mountStats(el) },
   configuracoes: { label: 'Ajustes', icon: 'sliders', mount: (el) => mountSettings(el) },

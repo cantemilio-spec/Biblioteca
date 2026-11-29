@@ -25,27 +25,58 @@ const enabled = () => getSetting('autoIdentify') !== false;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readQ = () => { const q = getSetting(KEY); return q && typeof q === 'object' ? { ...q } : {}; };
 
-/** Tenta achar a capa de um livro. Devolve 'found' | 'miss' | 'offline' | 'skip'. */
+const BASE_REVIEW = 0.6; // abaixo disso nem vale mostrar como candidata
+const COVER_SEARCH_SKIP = /\s*[(\[].*?[)\]]|\s*[:\-–—]\s.*$|\s+(vol(ume)?|v|livro|tomo|parte)\.?\s*\d+.*$/gi;
+/** Variações do título para nova tentativa: sem subtítulo, sem "(edição…)", sem "Vol. 2"… */
+export const titleVariants = (title) => {
+  const t = String(title || '').trim(), v = t.replace(COVER_SEARCH_SKIP, '').replace(/\s+/g, ' ').trim();
+  return v && v.toLowerCase() !== t.toLowerCase() && v.length >= 3 ? [v] : [];
+};
+/** Imagem com cara de capa: legível e vertical. */
+export async function looksLikeCover(blob) {
+  try {
+    const bm = await createImageBitmap(blob); const { width: w, height: h } = bm; bm.close?.();
+    return w >= 120 && h >= 180 && h / w >= 1.15 && h / w <= 2.0;
+  } catch { return false; }
+}
+/**
+ * Procura a capa de uma obra SEM baixar o livro. Ordem: ISBN → título + autor → variações do título.
+ * Só aceita correspondência confiável; o que ficar em dúvida volta como candidata para revisão manual.
+ * Devolve { r: 'found', blob, source, score } | { r: 'review', cands } | { r: 'miss' } | { r: 'offline' }.
+ */
+export async function findCover(meta, { search = searchBooks, fetchImg = fetchCover, variants = false, quality = false } = {}) {
+  let net = 0, partial = false, answered = false;
+  const accept = async (blob) => (!quality || (await looksLikeCover(blob)) ? blob : null);
+  const isbn = cleanIsbn(meta.isbn);
+  if (isbn && isValidIsbn(isbn)) { // 1) ISBN: correspondência garantida pelo próprio ISBN
+    try { const b = await accept(await fetchImg(`https://covers.openlibrary.org/b/isbn/${isbn}-L.jpg?default=false`)); if (b) return { r: 'found', blob: b, source: 'openlibrary', score: 1 }; } catch { /* tenta a busca */ }
+  }
+  const need = meta.author || isbn ? CONFIDENT : CONFIDENT_NO_AUTHOR;
+  const tries = [{ title: meta.title, author: meta.author, isbn: meta.isbn }, ...(variants ? titleVariants(meta.title).map((t) => ({ title: t, author: meta.author })) : [])];
+  const maybe = new Map();
+  for (const q of tries) { // 2) título + autor   3) variações
+    let res;
+    try { res = await search(q); } catch (e) { if (e instanceof MetadataUnavailable) { net++; continue; } return { r: 'miss' }; }
+    answered = true; partial = partial || res.partial;
+    const ranked = res.candidates.map((c) => ({ c, s: score({ ...meta, title: q.title }, c) })).filter((x) => x.c.coverUrl).sort((a, b) => b.s - a.s);
+    for (const { c, s } of ranked.filter((x) => x.s >= need).slice(0, 3)) {
+      try { const b = await accept(await fetchImg(c.coverUrl)); if (b) return { r: 'found', blob: b, source: c.source, score: s }; } catch { /* imagem fora do ar: tenta a próxima */ }
+    }
+    for (const { c, s } of ranked.filter((x) => x.s >= BASE_REVIEW && x.s < need)) if (!maybe.has(c.coverUrl)) maybe.set(c.coverUrl, { u: c.coverUrl, source: c.source, title: c.title, author: (c.authors || []).join(', '), s: Math.round(s * 100) / 100 });
+  }
+  if (!answered) return { r: 'offline' };
+  if (maybe.size) return { r: 'review', cands: [...maybe.values()].slice(0, 4) };
+  // 'não existe' só é conclusivo quando as DUAS fontes responderam e nenhuma imagem falhou na rede.
+  return partial || net ? { r: 'offline' } : { r: 'miss' };
+}
+
+/** Tenta achar a capa de um livro do aparelho. Devolve 'found' | 'miss' | 'offline' | 'skip'. */
 export async function resolveCover(book, { search = searchBooks, fetchImg = fetchCover } = {}) {
   const fresh = await db.get('books', book.id);
   if (!fresh || fresh.coverSource) return 'skip';
-  const save = async (blob, src) => ((await db.setCoverIfMissing(fresh.id, blob, src)) ? 'found' : 'skip');
-  let net = 0;
-  // 1) ISBN válido: capa direta, correspondência garantida pelo próprio ISBN.
-  const isbn = cleanIsbn(fresh.isbn);
-  if (isbn && isValidIsbn(isbn)) {
-    try { return await save(await fetchImg(`https://covers.openlibrary.org/b/isbn/${isbn}-L.jpg?default=false`), 'openlibrary'); } catch { /* tenta a busca */ }
-  }
-  // 2) Busca por ISBN / título + autor, aceitando só correspondência confiável (evita outra edição ou outro livro).
-  let res;
-  try { res = await search({ title: fresh.title, author: fresh.author, isbn: fresh.isbn }); } catch (e) { return e instanceof MetadataUnavailable ? 'offline' : 'miss'; }
-  const need = fresh.author || isbn ? CONFIDENT : CONFIDENT_NO_AUTHOR;
-  const ranked = res.candidates.map((c) => ({ c, s: score(fresh, c) })).filter((x) => x.c.coverUrl && x.s >= need).sort((a, b) => b.s - a.s).slice(0, 3);
-  for (const { c } of ranked) {
-    try { return await save(await fetchImg(c.coverUrl), c.source); } catch { net++; }
-  }
-  // Resultado só é conclusivo ('não existe') quando as DUAS fontes responderam; senão tenta de novo mais tarde sem gastar tentativa.
-  return res.partial && (!ranked.length || net === ranked.length) ? 'offline' : 'miss';
+  const f = await findCover(fresh, { search, fetchImg });
+  if (f.r === 'found') return (await db.setCoverIfMissing(fresh.id, f.blob, f.source)) ? 'found' : 'skip';
+  return f.r === 'review' ? 'miss' : f.r;
 }
 
 async function pass() {

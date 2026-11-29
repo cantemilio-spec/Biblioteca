@@ -9,7 +9,7 @@ import { libTabs, CLASSIC_TABS, isCatalogBook } from './lib-tabs.js';
 
 export const CLASSICS_SOURCE = 'adamastor';
 
-const API_BASE = 'https://boto-azul-api.cant-emilio.workers.dev';
+export const API_BASE = 'https://boto-azul-api.cant-emilio.workers.dev';
 
 export const CFG = {
   adamastor: {

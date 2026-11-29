@@ -10,6 +10,7 @@ import { CFG, getCatalog, fetchClassic, tint } from './classics.js';
 import { importFiles } from './importer.js';
 import { getUL, allUL, patchUL, customCats, addCustomCat, removeCustomCat, onUL } from './userlib.js';
 import { BUILTIN, SEM_CAT, categoriesOf } from './categorias.js';
+import { loadLocalCovers, loadRemoteCovers, hasLocalCover, hasRemoteCover, remoteUrl } from './capas-store.js';
 
 const SOURCES = ['adamastor', 'acervo', 'literatura', 'estante'];
 const SORTS = [['nome', 'Nome'], ['autor', 'Autor'], ['categoria', 'Categoria'], ['recentes', 'Adição recente']];
@@ -35,6 +36,9 @@ async function loadParts() {
     } catch { failed.add(s); if (!parts.has(s)) parts.set(s, []); }
   }));
 }
+
+/** Todas as obras (catálogos + livros do aparelho + guardadas offline), sem duplicar. Usado também pelo Gerenciador de Capas. */
+export async function loadAllItems() { await loadParts(); return buildItems(await db.getAll('books')); }
 
 const when = (iso) => { const t = Date.parse(iso); return Number.isFinite(t) ? t : 0; };
 
@@ -189,6 +193,7 @@ async function mountHub(root, tab) {
     try {
       const id = await fetchClassic(it.catalog, it.cfg);
       if (getUL(it.key)?.fav) await db.updateBook(id, (b) => ({ ...b, favorite: true })); // favorito feito antes do download passa para o livro
+      if (hasLocalCover(it)) { const c = await db.getCatCover(it.key); if (c?.blob) await db.setCoverIfMissing(id, c.blob, c.source || 'catalogo'); } // a capa achada antes passa para o livro baixado
       location.hash = `#ler-${id}`;
     } catch (e) {
       busy.delete(it.key); touch(it); render();
@@ -243,13 +248,24 @@ async function mountHub(root, tab) {
   }
 
   /* --- cartão --- */
+  const putImg = (coverEl, url) => { if (!alive) return; const img = h('img', { src: url, alt: '', decoding: 'async', draggable: 'false' }); coverEl.classList.remove('placeholder'); coverEl.replaceChildren(img); };
   function blobCover(it, coverEl) {
-    if (!it.book?.coverSource) return;
+    if (!it.book?.coverSource) return false;
     const id = it.book.id;
-    const put = (url) => { if (!alive) return; const img = h('img', { src: url, alt: '', decoding: 'async', draggable: 'false' }); coverEl.classList.remove('placeholder'); coverEl.replaceChildren(img); };
-    if (blobUrls.has(id)) { put(blobUrls.get(id)); return; }
-    db.get('covers', id).then((c) => { if (c?.blob && alive) { const u = URL.createObjectURL(c.blob); blobUrls.set(id, u); put(u); } }).catch(() => {});
+    if (blobUrls.has(id)) { putImg(coverEl, blobUrls.get(id)); return true; }
+    db.get('covers', id).then((c) => { if (c?.blob && alive) { const u = URL.createObjectURL(c.blob); blobUrls.set(id, u); putImg(coverEl, u); } }).catch(() => {});
+    return true;
   }
+  /** Capa encontrada pelo Gerenciador de Capas para obras do catálogo: primeiro a guardada no aparelho, depois a do R2. */
+  function catCover(it, coverEl) {
+    if (!it.catalog) return;
+    if (hasLocalCover(it)) {
+      const k = `cat:${it.key}`;
+      if (blobUrls.has(k)) { putImg(coverEl, blobUrls.get(k)); return; }
+      db.getCatCover(it.key).then((c) => { if (c?.blob && alive) { const u = URL.createObjectURL(c.blob); blobUrls.set(k, u); putImg(coverEl, u); } }).catch(() => {});
+    } else if (hasRemoteCover(it)) putImg(coverEl, remoteUrl(it));
+  }
+  const fallbackCover = (it, el) => { if (!blobCover(it, el)) catCover(it, el); };
 
   function card(it, { date = false } = {}) {
     const sh = shelfOf(it), pct = Math.round(progressOf(it) * 100), isBusy = busy.has(it.key);
@@ -263,8 +279,8 @@ async function mountHub(root, tab) {
       const img = h('img', { src: it.cover, alt: '', loading: 'lazy', decoding: 'async', fetchpriority: 'low', draggable: 'false' });
       cover = h('div', { class: 'cover' }, img);
       cover.style.background = tint(it.key);
-      img.addEventListener('error', () => { const p = ph(); cover.replaceWith(p); cover = p; blobCover(it, p); }, { once: true });
-    } else { cover = ph(); blobCover(it, cover); }
+      img.addEventListener('error', () => { const p = ph(); cover.replaceWith(p); cover = p; fallbackCover(it, p); }, { once: true });
+    } else { cover = ph(); fallbackCover(it, cover); }
     const tag = date && lastRead(it) ? `${fmtWhen(lastRead(it))}${pct ? ` · ${pct}%` : ''}`
       : sh ? `${SHELF_LABEL[sh]}${sh !== 'lido' && pct ? ` · ${pct}%` : ''}`
         : pct >= 98 ? 'Concluído' : pct ? `${pct}%` : (it.genre && it.genre !== it.categoria ? it.genre : it.categoria) || '';
@@ -325,7 +341,7 @@ async function mountHub(root, tab) {
     } else if (tab === 'estante') {
       const c = (s) => items.filter((i) => shelfOf(i) === s).length;
       chipsBox.replaceChildren(chip('todos', 'Todos', items.filter((i) => shelfOf(i)).length), chip('lendo', 'Lendo', c('lendo')), chip('quero', 'Quero ler', c('quero')), chip('lido', 'Lidos', c('lido')),
-        chip('historico', 'Histórico', items.filter((i) => lastRead(i)).length), h('span', { class: 'chip-sep' }), link('#colecoes', 'Coleções'), link('#biblioteca', 'Meus arquivos'));
+        chip('historico', 'Histórico', items.filter((i) => lastRead(i)).length), h('span', { class: 'chip-sep' }), link('#colecoes', 'Coleções'), link('#capas', 'Capas'), link('#biblioteca', 'Meus arquivos'));
     } else if (tab === 'categorias') {
       const stats = categoryStats();
       chipsBox.replaceChildren(h('button', { type: 'button', class: `chip${st.cat === '' ? ' on' : ''}`, 'aria-pressed': String(st.cat === ''), onclick: () => { st.cat = ''; render(); } }, 'Todas'),
@@ -408,10 +424,14 @@ async function mountHub(root, tab) {
   let t = 0;
   const onLib = () => { clearTimeout(t); t = setTimeout(refresh, 400); };
   window.addEventListener('bd:library', onLib);
+  const onCov = async () => { await loadLocalCovers(); onChange(); };
+  window.addEventListener('bd:covers', onCov);
 
+  await loadLocalCovers();
+  loadRemoteCovers().then((chg) => { if (chg && alive) onChange(); });
   await loadParts(); // do cache (instantâneo) ou da rede
   await reload();
   render();
 
-  return () => { alive = false; drawId++; offUL(); listeners.delete(refresh); window.removeEventListener('bd:library', onLib); clearTimeout(t); blobUrls.forEach((u) => URL.revokeObjectURL(u)); blobUrls.clear(); };
+  return () => { alive = false; drawId++; offUL(); listeners.delete(refresh); window.removeEventListener('bd:library', onLib); window.removeEventListener('bd:covers', onCov); clearTimeout(t); blobUrls.forEach((u) => URL.revokeObjectURL(u)); blobUrls.clear(); };
 }
