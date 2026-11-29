@@ -839,21 +839,21 @@
     },
     "us|moby dick|melville|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:10.219Z",
+      "proxima_tentativa": "2026-12-01T07:36:15.936Z",
       "pedido": "moby dick (melville)",
       "categoria": "Literatura Norte-Americana",
-      "atualizado_em": "2026-11-27T01:41:10.219Z"
+      "atualizado_em": "2026-11-29T07:36:15.936Z"
     },
     "us||hawthorne|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:10.541Z",
+      "proxima_tentativa": "2026-12-01T07:36:16.329Z",
       "pedido": "obra de (hawthorne)",
       "categoria": "Literatura Norte-Americana",
-      "atualizado_em": "2026-11-27T01:41:10.541Z"
+      "atualizado_em": "2026-11-29T07:36:16.329Z"
     },
     "us||london|1": {
       "status": "erro",
@@ -866,48 +866,48 @@
     },
     "us||alcott|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:10.810Z",
+      "proxima_tentativa": "2026-12-01T07:36:16.760Z",
       "pedido": "obra de (alcott)",
       "categoria": "Literatura Norte-Americana",
-      "atualizado_em": "2026-11-27T01:41:10.810Z"
+      "atualizado_em": "2026-11-29T07:36:16.760Z"
     },
     "de|metamorfose|kafka|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:12.219Z",
+      "proxima_tentativa": "2026-12-01T07:36:19.481Z",
       "pedido": "metamorfose (kafka)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:12.219Z"
+      "atualizado_em": "2026-11-29T07:36:19.481Z"
     },
     "de||kafka|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:carta-ao-pai-franz-kafka: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-o-covil-editorial-inquerito: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-consideracoes-sobre-o-pecado-o-sofrimento-a-esperanca-e-o-verdadeiro-caminho-1992: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encont",
-      "proxima_tentativa": "2026-11-29T01:41:12.511Z",
+      "proxima_tentativa": "2026-12-01T07:36:19.956Z",
       "pedido": "obra de (kafka)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:12.511Z"
+      "atualizado_em": "2026-11-29T07:36:19.956Z"
     },
     "de|processo|kafka|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:14.010Z",
+      "proxima_tentativa": "2026-12-01T07:36:22.437Z",
       "pedido": "processo (kafka)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:14.010Z"
+      "atualizado_em": "2026-11-29T07:36:22.437Z"
     },
     "de||grimm|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:perolasediamante30510gut: já importado | wikisource:Contos de Grimm: já importado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:14.351Z",
+      "proxima_tentativa": "2026-12-01T07:36:26.745Z",
       "pedido": "obra de (grimm)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:14.351Z"
+      "atualizado_em": "2026-11-29T07:36:26.745Z"
     },
     "de||grimm|2": {
       "status": "concluido",
@@ -921,12 +921,12 @@
     },
     "de||grimm|3": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:perolasediamante30510gut: já importado | wikisource:Contos de Grimm: já importado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:14.550Z",
+      "proxima_tentativa": "2026-12-01T07:36:26.961Z",
       "pedido": "obra de (grimm)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:14.550Z"
+      "atualizado_em": "2026-11-29T07:36:26.962Z"
     },
     "de||goethe|1": {
       "status": "concluido",
@@ -940,12 +940,12 @@
     },
     "de|fausto|goethe|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:fausto-johann-wolfgang-von-goethe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource:Fausto (traduzido por António Feliciano de Castilho): já existe na biblioteca (Fausto (traduzido por António Feliciano de Castilho)) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:16.075Z",
+      "proxima_tentativa": "2026-12-01T07:36:29.441Z",
       "pedido": "fausto (goethe)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:16.075Z"
+      "atualizado_em": "2026-11-29T07:36:29.441Z"
     },
     "de||schiller|1": {
       "status": "erro",
@@ -967,21 +967,21 @@
     },
     "de||zweig|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:dli.ernet.447892: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:16.500Z",
+      "proxima_tentativa": "2026-12-01T07:36:29.880Z",
       "pedido": "obra de (zweig)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:16.500Z"
+      "atualizado_em": "2026-11-29T07:36:29.880Z"
     },
     "de||thomas mann/mann|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:a-genese-do-doutor-fausto-thomas-mann: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:16.850Z",
+      "proxima_tentativa": "2026-12-01T07:36:30.327Z",
       "pedido": "obra de (thomas mann/mann)",
       "categoria": "Literatura Alemã",
-      "atualizado_em": "2026-11-27T01:41:16.850Z"
+      "atualizado_em": "2026-11-29T07:36:30.327Z"
     },
     "it|divina comedia|dante|1": {
       "status": "erro",
@@ -1003,21 +1003,21 @@
     },
     "it|decameron|boccaccio|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:18.876Z",
+      "proxima_tentativa": "2026-12-01T07:36:32.884Z",
       "pedido": "decameron (boccaccio)",
       "categoria": "Literatura Italiana",
-      "atualizado_em": "2026-11-27T01:41:18.876Z"
+      "atualizado_em": "2026-11-29T07:36:32.884Z"
     },
     "it|pinoquio|collodi|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:20.843Z",
+      "proxima_tentativa": "2026-12-01T07:36:35.012Z",
       "pedido": "pinoquio (collodi)",
       "categoria": "Literatura Italiana",
-      "atualizado_em": "2026-11-27T01:41:20.843Z"
+      "atualizado_em": "2026-11-29T07:36:35.012Z"
     },
     "it||manzoni|1": {
       "status": "concluido",
@@ -1031,30 +1031,30 @@
     },
     "it|coracao|amicis|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:coraotraddev00deam: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:22.735Z",
+      "proxima_tentativa": "2026-12-01T07:36:37.556Z",
       "pedido": "coracao (amicis)",
       "categoria": "Literatura Italiana",
-      "atualizado_em": "2026-11-27T01:41:22.735Z"
+      "atualizado_em": "2026-11-29T07:36:37.556Z"
     },
     "it||salgari|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:23.117Z",
+      "proxima_tentativa": "2026-12-01T07:36:39.210Z",
       "pedido": "obra de (salgari)",
       "categoria": "Literatura Italiana",
-      "atualizado_em": "2026-11-27T01:41:23.117Z"
+      "atualizado_em": "2026-11-29T07:36:39.210Z"
     },
     "it|principe|maquiavel/machiavelli|1": {
       "status": "pendente",
-      "tentativas": 4,
-      "motivo": "fonte indisponível: internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:colecao-os-pensadores-nicolau-maquiavel_202601: sem licença de redistribuição explícita (licenseur",
-      "proxima_tentativa": "2026-11-29T01:41:25.847Z",
+      "tentativas": 5,
+      "motivo": "fonte indisponível: internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:001143485-o-principe_202601: sem licença de redistribuição explícita (licenseurl: nenhuma; possibl",
+      "proxima_tentativa": "2026-12-01T07:36:41.756Z",
       "pedido": "principe (maquiavel/machiavelli)",
       "categoria": "Literatura Italiana",
-      "atualizado_em": "2026-11-27T01:41:25.847Z"
+      "atualizado_em": "2026-11-29T07:36:41.756Z"
     },
     "es|quixote|cervantes|1": {
       "status": "concluido",
@@ -1068,30 +1068,30 @@
     },
     "es||cervantes|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:oengenhosofidal01saavgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:oengenhosofidal00saavgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:livros-de-meditacao-e-auto-ajuda: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource:Dom Quixote: já importado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:26.323Z",
+      "proxima_tentativa": "2026-12-01T07:36:42.286Z",
       "pedido": "obra de (cervantes)",
       "categoria": "Literatura Espanhola",
-      "atualizado_em": "2026-11-27T01:41:26.323Z"
+      "atualizado_em": "2026-11-29T07:36:42.286Z"
     },
     "es||galdos|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:26.654Z",
+      "proxima_tentativa": "2026-12-01T07:36:42.768Z",
       "pedido": "obra de (galdos)",
       "categoria": "Literatura Espanhola",
-      "atualizado_em": "2026-11-27T01:41:26.654Z"
+      "atualizado_em": "2026-11-29T07:36:42.768Z"
     },
     "es||becquer/bécquer|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:27.032Z",
+      "proxima_tentativa": "2026-12-01T07:36:43.069Z",
       "pedido": "obra de (becquer/bécquer)",
       "categoria": "Literatura Espanhola",
-      "atualizado_em": "2026-11-27T01:41:27.032Z"
+      "atualizado_em": "2026-11-29T07:36:43.069Z"
     },
     "es||quevedo|1": {
       "status": "erro",
@@ -1123,12 +1123,12 @@
     },
     "gr|odisseia|homero|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:hq-fragmentos-do-horror-volume-unico-junji-ito: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:odisseia-vol.-01-trad-pe.-manuel-alves-correia_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:28.737Z",
+      "proxima_tentativa": "2026-12-01T07:36:45.546Z",
       "pedido": "odisseia (homero)",
       "categoria": "Literatura Grega",
-      "atualizado_em": "2026-11-27T01:41:28.737Z"
+      "atualizado_em": "2026-11-29T07:36:45.546Z"
     },
     "gr||homero|1": {
       "status": "concluido",
@@ -1152,12 +1152,12 @@
     },
     "gr||euripides/eurípides|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:29.029Z",
+      "proxima_tentativa": "2026-12-01T07:36:45.864Z",
       "pedido": "obra de (euripides/eurípides)",
       "categoria": "Literatura Grega",
-      "atualizado_em": "2026-11-27T01:41:29.029Z"
+      "atualizado_em": "2026-11-29T07:36:45.864Z"
     },
     "gr||esquilo|1": {
       "status": "concluido",
@@ -1200,57 +1200,57 @@
     },
     "un||andersen|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:apequenasereia_201807: sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:sophia-de-mello-breyner-andersen-o-nu-na-antiguidade-classica: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:29.656Z",
+      "proxima_tentativa": "2026-12-01T07:36:46.457Z",
       "pedido": "obra de (andersen)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:29.656Z"
+      "atualizado_em": "2026-11-29T07:36:46.457Z"
     },
     "un||andersen|2": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive:apequenasereia_201807: sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:sophia-de-mello-breyner-andersen-o-nu-na-antiguidade-classica: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:29.831Z",
+      "proxima_tentativa": "2026-12-01T07:36:46.699Z",
       "pedido": "obra de (andersen)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:29.831Z"
+      "atualizado_em": "2026-11-29T07:36:46.699Z"
     },
     "un||ibsen|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:Constituição de 1988 da República Federativa do Brasil: já existe na biblioteca (Constituição de 1988 da República Federativa do Brasil) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:30.118Z",
+      "proxima_tentativa": "2026-12-01T07:36:47.295Z",
       "pedido": "obra de (ibsen)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:30.118Z"
+      "atualizado_em": "2026-11-29T07:36:47.295Z"
     },
     "un||sienkiewicz|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:30.519Z",
+      "proxima_tentativa": "2026-12-01T07:36:47.714Z",
       "pedido": "obra de (sienkiewicz)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:30.519Z"
+      "atualizado_em": "2026-11-29T07:36:47.714Z"
     },
     "un||strindberg|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:30.812Z",
+      "proxima_tentativa": "2026-12-01T07:36:48.016Z",
       "pedido": "obra de (strindberg)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:30.812Z"
+      "atualizado_em": "2026-11-29T07:36:48.016Z"
     },
     "un||lagerlof/lagerlöf|1": {
       "status": "pendente",
-      "tentativas": 4,
+      "tentativas": 5,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T01:41:31.090Z",
+      "proxima_tentativa": "2026-12-01T07:36:48.403Z",
       "pedido": "obra de (lagerlof/lagerlöf)",
       "categoria": "Literatura Universal",
-      "atualizado_em": "2026-11-27T01:41:31.090Z"
+      "atualizado_em": "2026-11-29T07:36:48.403Z"
     },
     "un||tagore|1": {
       "status": "erro",
@@ -1390,40 +1390,54 @@
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-11-28T13:21:18.296Z",
+      "verificado_em": "2026-11-29T07:36:12.106Z",
       "disponivel": false,
       "erro": "HTTP 503",
       "detalhe": "indisponível nesta execução; será testada de novo na próxima"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-11-28T13:21:18.595Z",
+      "verificado_em": "2026-11-29T07:36:12.313Z",
       "disponivel": true,
-      "ms": 354,
+      "ms": 147,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-28T13:21:18.595Z"
+      "ultimo_ok": "2026-11-29T07:36:12.313Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-11-28T13:21:18.949Z",
+      "verificado_em": "2026-11-29T07:36:12.460Z",
       "disponivel": true,
-      "ms": 167,
+      "ms": 151,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-28T13:21:18.949Z"
+      "ultimo_ok": "2026-11-29T07:36:12.460Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-11-28T13:21:19.116Z",
+      "verificado_em": "2026-11-29T07:36:12.611Z",
       "disponivel": true,
-      "ms": 284,
+      "ms": 505,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-28T13:21:19.116Z"
+      "ultimo_ok": "2026-11-29T07:36:12.611Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-11-29T07:36:12.103Z",
+      "fim": "2026-11-29T07:36:48.405Z",
+      "novos": 0,
+      "tentados": 27,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": false,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 27
+    },
     {
       "inicio": "2026-11-28T13:21:18.292Z",
       "fim": "2026-11-28T13:21:39.455Z",
@@ -1619,28 +1633,14 @@
         "adamastor": true
       },
       "total": 16
-    },
-    {
-      "inicio": "2026-11-23T21:13:47.969Z",
-      "fim": "2026-11-23T21:14:49.237Z",
-      "novos": 0,
-      "tentados": 40,
-      "parou_por": "lote de 40 itens",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": false
-      },
-      "total": 8
     }
   ],
-  "atualizado_em": "2026-11-28T13:21:39.457Z",
+  "atualizado_em": "2026-11-29T07:36:48.406Z",
   "ultima_execucao": {
-    "inicio": "2026-11-28T13:21:18.292Z",
-    "fim": "2026-11-28T13:21:39.455Z",
+    "inicio": "2026-11-29T07:36:12.103Z",
+    "fim": "2026-11-29T07:36:48.405Z",
     "novos": 0,
-    "tentados": 14,
+    "tentados": 27,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": false,
