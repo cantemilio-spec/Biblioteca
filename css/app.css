@@ -419,3 +419,21 @@ a.chip { text-decoration: none; }
 .cat-opt input { width: 20px; min-height: 20px; height: 20px; flex: none; accent-color: var(--primary); box-shadow: none; padding: 0; }
 .cat-opt small { margin-left: auto; color: var(--text-2); }
 .cat-new { display: flex; gap: 8px; align-items: center; }
+
+/* ---------- Gerenciador de Capas ---------- */
+.cg-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.cg-actions input { flex: 1 1 200px; min-width: 0; }
+.cg-prog { margin: 8px 0; } .cg-prog .hint { margin: 6px 0 0; overflow-wrap: anywhere; }
+.cg-det { margin: 4px 0 12px; background: var(--surface); border-radius: 14px; padding: 4px 14px; }
+.cg-det summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 500; }
+.cg-list { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 8px; }
+.cg-row { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border-radius: 14px; padding: 10px 12px; }
+.cg-main { flex: 1; min-width: 0; } .cg-main .imp-title { overflow-wrap: anywhere; }
+.cg-row > .btn { flex: none; min-height: 40px; }
+.cg-cands { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; margin-top: 8px; }
+.cg-cands.inline { display: flex; flex-wrap: wrap; gap: 8px; }
+.cg-cand { display: grid; gap: 2px; text-align: left; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 6px; cursor: pointer; font: inherit; color: var(--text); min-width: 0; }
+.cg-cand img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; background: var(--surface-3); }
+.cg-cands.inline .cg-cand { width: 72px; } .cg-cand span { font-size: .75rem; font-weight: 600; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } .cg-cand small { font-size: .7rem; color: var(--text-2); }
+.cg-fix { display: grid; gap: 10px; } .cg-fix label { display: grid; gap: 4px; font-size: .85rem; color: var(--text-2); }
+.cg-more { display: flex; justify-content: center; margin: 8px 0 16px; }
