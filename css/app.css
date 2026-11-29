@@ -393,3 +393,29 @@ dialog.modal footer .btn.primary { order: 9; }
 .cv-status.busy::before { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--border); border-top-color: var(--primary); animation: cvspin .9s linear infinite; }
 .cv-status.ok { color: var(--link); } .cv-status.warn { color: var(--text-2); }
 @keyframes cvspin { to { transform: rotate(360deg); } }
+
+/* Biblioteca reorganizada (hub): ferramentas, chips, seções por categoria */
+.hub-tools { display: flex; gap: 8px; margin-top: 8px; }
+.hub-tools[hidden], .hub-note[hidden], .hub-sections[hidden], .hub-grid[hidden] { display: none; }
+.hub-sort { width: auto; min-height: 40px; border-radius: 10px; padding: 0 12px; font-size: .85rem; max-width: 100%; }
+.hub-tools:has(.hub-sort[hidden]) { display: none; }
+a.chip { text-decoration: none; }
+.chip .chip-n { color: var(--text-2); font-size: .75rem; font-weight: 400; }
+.chip.on .chip-n { color: inherit; opacity: .8; }
+.hub-note { margin: 0 0 8px; padding: 8px 12px; border-radius: 10px; background: var(--surface-2); }
+.hub-sec { margin: 4px 0 24px; }
+.hub-sec-h { display: flex; align-items: baseline; gap: 8px; margin: 12px 0 4px; }
+.hub-sec-h h2 { font-size: 1.05rem; margin: 0; flex: none; max-width: 70%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hub-sec-h .btn { margin-left: auto; min-height: 36px; padding: 0 10px; }
+.hub-row.books.grid { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(112px * var(--grid-k, 1)); gap: 12px; overflow-x: auto; margin: 0 -16px; padding: 8px 16px 4px; scrollbar-width: none; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: 16px; }
+.hub-row.books.grid::-webkit-scrollbar { display: none; }
+.hub-row .book { scroll-snap-align: start; }
+@media (min-width: 600px) { .hub-row.books.grid { margin: 0 -24px; padding: 8px 24px 4px; scroll-padding-inline: 24px; } }
+.hub-grid .book-title { -webkit-line-clamp: 3; }
+.hub-grid .meta, .hub-row .meta { min-height: 4.6em; }
+.cl-tag { min-height: 1em; }
+.cat-pick { display: grid; gap: 2px; margin: 8px 0 12px; max-height: 46vh; overflow: auto; }
+.cat-opt { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 4px; cursor: pointer; }
+.cat-opt input { width: 20px; min-height: 20px; height: 20px; flex: none; accent-color: var(--primary); box-shadow: none; padding: 0; }
+.cat-opt small { margin-left: auto; color: var(--text-2); }
+.cat-new { display: flex; gap: 8px; align-items: center; }
