@@ -846,12 +846,12 @@
     },
     "in||kafka|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:carta-ao-pai-franz-kafka: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-o-covil-editorial-inquerito: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-consideracoes-sobre-o-pecado-o-sofrimento-a-esperanca-e-o-verdadeiro-caminho-1992: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encont",
-      "proxima_tentativa": "2026-11-29T13:36:51.296Z",
+      "proxima_tentativa": "2026-12-01T19:15:07.485Z",
       "pedido": "obra de (kafka)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-27T13:36:51.296Z"
+      "atualizado_em": "2026-11-29T19:15:07.486Z"
     },
     "in|primo basilio|queiros/queirós|1": {
       "status": "concluido",
@@ -1001,12 +1001,12 @@
     },
     "in|peregrinacao|pinto|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:dli.ernet.447925: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T13:36:53.338Z",
+      "proxima_tentativa": "2026-12-01T19:15:09.602Z",
       "pedido": "peregrinacao (pinto)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-27T13:36:53.338Z"
+      "atualizado_em": "2026-11-29T19:15:09.602Z"
     },
     "in||castelo branco|1": {
       "status": "erro",
@@ -1029,12 +1029,12 @@
     },
     "fi|republica|plato/platao|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:platao-trad.-c.-a.-nunes-vi-vii-a-republica_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:isbn-978-972-31-0509-8-250h: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T13:36:54.886Z",
+      "proxima_tentativa": "2026-12-01T19:15:12.169Z",
       "pedido": "republica (plato/platao)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:36:54.886Z"
+      "atualizado_em": "2026-11-29T19:15:12.169Z"
     },
     "fi||plato/platao|1": {
       "status": "concluido",
@@ -1048,12 +1048,12 @@
     },
     "fi||plato/platao|2": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:escritos-completos-de-platao: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platonispoliteiaab: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platao-trad.-c.-a.-nunes-vi-vii-a-republica_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platao-gorgias: sem licença de redistribuição explícita (licenseu",
-      "proxima_tentativa": "2026-11-29T13:36:55.243Z",
+      "proxima_tentativa": "2026-12-01T19:15:12.618Z",
       "pedido": "obra de (plato/platao)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:36:55.243Z"
+      "atualizado_em": "2026-11-29T19:15:12.618Z"
     },
     "fi||aristotle/aristoteles|1": {
       "status": "concluido",
@@ -1067,12 +1067,12 @@
     },
     "fi|meditacoes|aurelius/aurelio|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T13:36:56.746Z",
+      "proxima_tentativa": "2026-12-01T19:15:15.291Z",
       "pedido": "meditacoes (aurelius/aurelio)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:36:56.746Z"
+      "atualizado_em": "2026-11-29T19:15:15.291Z"
     },
     "fi||seneca|1": {
       "status": "concluido",
@@ -1086,12 +1086,12 @@
     },
     "fi||epictetus/epicteto|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:OEncheiridionDeEpictetoEdicaoBilingue: sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/3.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:a-arte-de-viver: EPUB com 38.4 MB excede o limite de 25.0 MB (ou é pequeno demais para ser um livro) (decisão anterior) | internet-archive:manualdeepictto00epicgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:enchbifinal26.04.12: sem licença de red",
-      "proxima_tentativa": "2026-11-29T13:36:57.009Z",
+      "proxima_tentativa": "2026-12-01T19:15:15.699Z",
       "pedido": "obra de (epictetus/epicteto)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:36:57.009Z"
+      "atualizado_em": "2026-11-29T19:15:15.699Z"
     },
     "fi|discurso metodo|descartes|1": {
       "status": "concluido",
@@ -1105,12 +1105,12 @@
     },
     "fi|etica|spinoza/espinosa|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive:spinozabaruch.eticaautenticaeditora: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T13:37:00.004Z",
+      "proxima_tentativa": "2026-12-01T19:15:17.986Z",
       "pedido": "etica (spinoza/espinosa)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:37:00.005Z"
+      "atualizado_em": "2026-11-29T19:15:17.986Z"
     },
     "fi||kant|1": {
       "status": "erro",
@@ -1143,21 +1143,21 @@
     },
     "fi|principe|machiavelli/maquiavel|1": {
       "status": "pendente",
-      "tentativas": 5,
-      "motivo": "fonte indisponível: internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:colecao-os-pensadores-nicolau-maquiavel_202601: sem licença de redistribuição explícita (licenseur",
-      "proxima_tentativa": "2026-11-29T13:37:04.627Z",
+      "tentativas": 6,
+      "motivo": "fonte indisponível: internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:colecao-os-pensadores-nicolau-maquiavel_202601: sem licença de redistribuição explícita (licenseur",
+      "proxima_tentativa": "2026-12-01T19:15:20.298Z",
       "pedido": "principe (machiavelli/maquiavel)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:37:04.627Z"
+      "atualizado_em": "2026-11-29T19:15:20.298Z"
     },
     "fi|contrato social|rousseau|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-29T13:37:07.059Z",
+      "proxima_tentativa": "2026-12-01T19:15:22.335Z",
       "pedido": "contrato social (rousseau)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-11-27T13:37:07.059Z"
+      "atualizado_em": "2026-11-29T19:15:22.335Z"
     },
     "fi||schopenhauer|1": {
       "status": "erro",
@@ -1698,40 +1698,54 @@
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-11-29T07:35:13.145Z",
+      "verificado_em": "2026-11-29T19:15:02.891Z",
       "disponivel": false,
       "erro": "HTTP 503",
       "detalhe": "indisponível nesta execução; será testada de novo na próxima"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-11-29T07:35:13.531Z",
+      "verificado_em": "2026-11-29T19:15:03.405Z",
       "disponivel": true,
-      "ms": 482,
+      "ms": 653,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-29T07:35:13.531Z"
+      "ultimo_ok": "2026-11-29T19:15:03.405Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-11-29T07:35:14.217Z",
+      "verificado_em": "2026-11-29T19:15:04.285Z",
       "disponivel": true,
-      "ms": 336,
+      "ms": 2279,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-29T07:35:14.217Z"
+      "ultimo_ok": "2026-11-29T19:15:04.285Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-11-29T07:35:14.013Z",
+      "verificado_em": "2026-11-29T19:15:04.059Z",
       "disponivel": true,
-      "ms": 204,
+      "ms": 226,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-29T07:35:14.013Z"
+      "ultimo_ok": "2026-11-29T19:15:04.059Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-11-29T19:15:02.886Z",
+      "fim": "2026-11-29T19:15:22.340Z",
+      "novos": 0,
+      "tentados": 9,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": false,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 64
+    },
     {
       "inicio": "2026-11-29T07:35:13.142Z",
       "fim": "2026-11-29T07:36:12.058Z",
@@ -1925,27 +1939,14 @@
         "adamastor": true
       },
       "total": 39
-    },
-    {
-      "inicio": "2026-11-23T10:44:32.254Z",
-      "fim": "2026-11-23T10:52:22.836Z",
-      "novos": 15,
-      "tentados": 100,
-      "parou_por": "lote de 100 itens",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "adamastor": true
-      },
-      "total": 38
     }
   ],
-  "atualizado_em": "2026-11-29T07:36:12.059Z",
+  "atualizado_em": "2026-11-29T19:15:22.341Z",
   "ultima_execucao": {
-    "inicio": "2026-11-29T07:35:13.142Z",
-    "fim": "2026-11-29T07:36:12.058Z",
+    "inicio": "2026-11-29T19:15:02.886Z",
+    "fim": "2026-11-29T19:15:22.340Z",
     "novos": 0,
-    "tentados": 20,
+    "tentados": 9,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": false,
