@@ -1,6 +1,6 @@
 # Relatório: Literatura internacional
 
-Última execução: 2026-11-30T07:56:42.927Z — parou por: fim da lista
+Última execução: 2026-11-30T13:42:26.793Z — parou por: fim da lista
 
 Concluídos **27** | pendentes 64 | com erro 47 | bloqueados (sem direitos/não encontrados) 0
 
