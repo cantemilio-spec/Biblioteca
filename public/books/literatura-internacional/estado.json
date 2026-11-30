@@ -380,12 +380,12 @@
     },
     "fr|candido|voltaire|1": {
       "status": "pendente",
-      "tentativas": 5,
+      "tentativas": 6,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-11-30T07:35:05.971Z",
+      "proxima_tentativa": "2026-12-02T07:56:42.908Z",
       "pedido": "candido (voltaire)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-11-28T07:35:05.971Z"
+      "atualizado_em": "2026-11-30T07:56:42.908Z"
     },
     "fr||moliere/molière|1": {
       "status": "erro",
@@ -1390,40 +1390,54 @@
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-11-30T01:42:40.811Z",
+      "verificado_em": "2026-11-30T07:56:38.829Z",
       "disponivel": false,
       "erro": "HTTP 503",
       "detalhe": "indisponível nesta execução; será testada de novo na próxima"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-11-30T01:42:40.921Z",
+      "verificado_em": "2026-11-30T07:56:39.256Z",
       "disponivel": true,
-      "ms": 289,
+      "ms": 308,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:40.921Z"
+      "ultimo_ok": "2026-11-30T07:56:39.256Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-11-30T01:42:41.210Z",
+      "verificado_em": "2026-11-30T07:56:39.565Z",
       "disponivel": true,
-      "ms": 65,
+      "ms": 361,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:41.210Z"
+      "ultimo_ok": "2026-11-30T07:56:39.565Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-11-30T01:42:41.275Z",
+      "verificado_em": "2026-11-30T07:56:39.926Z",
       "disponivel": true,
-      "ms": 308,
+      "ms": 424,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:41.275Z"
+      "ultimo_ok": "2026-11-30T07:56:39.926Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-11-30T07:56:38.825Z",
+      "fim": "2026-11-30T07:56:42.927Z",
+      "novos": 0,
+      "tentados": 1,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": false,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 27
+    },
     {
       "inicio": "2026-11-30T01:42:40.807Z",
       "fim": "2026-11-30T01:43:14.031Z",
@@ -1619,28 +1633,14 @@
         "adamastor": false
       },
       "total": 17
-    },
-    {
-      "inicio": "2026-11-24T07:41:38.392Z",
-      "fim": "2026-11-24T07:42:36.711Z",
-      "novos": 1,
-      "tentados": 40,
-      "parou_por": "lote de 40 itens",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": true
-      },
-      "total": 17
     }
   ],
-  "atualizado_em": "2026-11-30T01:43:14.033Z",
+  "atualizado_em": "2026-11-30T07:56:42.930Z",
   "ultima_execucao": {
-    "inicio": "2026-11-30T01:42:40.807Z",
-    "fim": "2026-11-30T01:43:14.031Z",
+    "inicio": "2026-11-30T07:56:38.825Z",
+    "fim": "2026-11-30T07:56:42.927Z",
     "novos": 0,
-    "tentados": 22,
+    "tentados": 1,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": false,
