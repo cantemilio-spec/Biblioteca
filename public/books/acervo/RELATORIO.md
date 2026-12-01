@@ -1,8 +1,8 @@
 # Relatório: Acervo
 
-Última execução: 2026-11-30T01:42:40.607Z — parou por: fim da lista
+Última execução: 2026-12-01T08:48:26.415Z — parou por: fim da lista
 
-Concluídos **64** | pendentes 38 | com erro 58 | bloqueados (sem direitos/não encontrados) 0
+Concluídos **65** | pendentes 37 | com erro 58 | bloqueados (sem direitos/não encontrados) 0
 
 Fontes: Project Gutenberg: indisponível · Internet Archive: disponível · Wikisource (pt): disponível · Projecto Adamastor: disponível
 
@@ -45,6 +45,7 @@ Fontes: Project Gutenberg: indisponível · Internet Archive: disponível · Wik
 | Internacionais | A Divina Comédia – Dante Alighieri | Dante | pt | internet-archive | [fonte](https://archive.org/details/a-divina-comedia-dante-alighieri) | Domínio público/CC0 — https://creativecommons.org/publicdomain/mark/1.0/ | NÃO — revisar |
 | Internacionais | A Relíquia | Eça de Queirós | pt | internet-archive | [fonte](https://archive.org/details/queiros-eca-de-a-reliquia-lusolivros) | Domínio público/CC0 — https://creativecommons.org/publicdomain/mark/1.0/ | NÃO — revisar |
 | Internacionais | Á Roda da Lua (5ª edição) | verne | pt | wikisource | [fonte](https://pt.wikisource.org/wiki/%C3%81_Roda_da_Lua_(5%C2%AA_edi%C3%A7%C3%A3o)) | Wikisource em português: conteúdo livre (domínio público ou licença livre CC BY-SA). Atribuição: pt.wikisource.org e colaboradores. Edição/tradução específica não verificada individualmente. | NÃO — revisar |
+| Internacionais | A Volta do Mundo em Oitenta Dias (3ª edição) | verne | pt | wikisource | [fonte](https://pt.wikisource.org/wiki/A_Volta_do_Mundo_em_Oitenta_Dias_(3%C2%AA_edi%C3%A7%C3%A3o)) | Wikisource em português: conteúdo livre (domínio público ou licença livre CC BY-SA). Atribuição: pt.wikisource.org e colaboradores. Edição/tradução específica não verificada individualmente. | NÃO — revisar |
 | Internacionais | Ballada do Enforcado | wilde | pt | wikisource | [fonte](https://pt.wikisource.org/wiki/Ballada_do_Enforcado) | Wikisource em português: conteúdo livre (domínio público ou licença livre CC BY-SA). Atribuição: pt.wikisource.org e colaboradores. Edição/tradução específica não verificada individualmente. | NÃO — revisar |
 | Internacionais | Constituição de 1988 da República Federativa do Brasil | ibsen | pt | wikisource | [fonte](https://pt.wikisource.org/wiki/Constitui%C3%A7%C3%A3o_de_1988_da_Rep%C3%BAblica_Federativa_do_Brasil) | Wikisource em português: conteúdo livre (domínio público ou licença livre CC BY-SA). Atribuição: pt.wikisource.org e colaboradores. Edição/tradução específica não verificada individualmente. | NÃO — revisar |
 | Internacionais | Contos de Natal Portugueses: Coletânea de Histórias, Textos, Lendas e Poemas de vários autores clássicos portugueses | Eça de Queirós, Mário de Sá-Carneiro, João da Câmara, Ramalho Ortigão, Bocage, Júlio Brandão, Abel Botelho, Gomes Leal, José Ferreira, Fernando Pessoa, Raul Brandão, Carlos Malheiro Dias, Afonso Duarte, Fialho de Almeida, Brito Camacho, Pina de Morais | pt | internet-archive | [fonte](https://archive.org/details/livros-luso-contos-de-natal-portugueses) | Domínio público/CC0 — https://creativecommons.org/publicdomain/mark/1.0/ | NÃO — revisar |
@@ -82,7 +83,6 @@ Fontes: Project Gutenberg: indisponível · Internet Archive: disponível · Wik
 - **conde monte cristo (dumas)** (Internacionais) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **tres mosqueteiros (dumas)** (Internacionais) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **obra de (dumas)** (Internacionais) — erro: internet-archive:memoriasdummedic00duma: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) | internet-archive:ohomemmulher00duma: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) | wikisource:Memorias de José Garibaldi: já existe na biblioteca (Memorias de José Garibaldi) | wikisource:Maria Dupplessis: download falhou (HTTP 403)
-- **volta mundo (verne)** (Internacionais) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **guerra paz (tolstoy/tolstoi)** (Internacionais) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **anna karenina (tolstoy/tolstoi)** (Internacionais) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **obra de (tolstoy/tolstoi)** (Internacionais) — pendente: fonte indisponível: internet-archive:a-morte-de-ivan-ilitch-edicao-exclusiva-amazon-liev-tolstoi-tolstoi-liev: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado

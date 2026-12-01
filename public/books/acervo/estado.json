@@ -23,12 +23,12 @@
     },
     "br|memorial aires|machado|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:memorialAires: EPUB com 67.5 MB excede o limite de 25.0 MB (ou é pequeno demais para ser um livro) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:17.686Z",
+      "proxima_tentativa": "2026-12-03T08:47:59.195Z",
       "pedido": "memorial aires (machado)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-11-29T07:35:17.686Z"
+      "atualizado_em": "2026-12-01T08:47:59.195Z"
     },
     "br|helena|machado|1": {
       "status": "concluido",
@@ -80,30 +80,30 @@
     },
     "in|miseraveis|hugo|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:Os Miseraveis (trad. Justiniano José da Rocha): já existe na biblioteca (Os Miseraveis (trad. Justiniano José da Rocha)) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:32.189Z",
+      "proxima_tentativa": "2026-12-03T08:48:08.583Z",
       "pedido": "miseraveis (hugo)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:32.189Z"
+      "atualizado_em": "2026-12-01T08:48:08.583Z"
     },
     "in|conde monte cristo|dumas|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:35.362Z",
+      "proxima_tentativa": "2026-12-03T08:48:10.068Z",
       "pedido": "conde monte cristo (dumas)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:35.362Z"
+      "atualizado_em": "2026-12-01T08:48:10.068Z"
     },
     "in|tres mosqueteiros|dumas|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:39.640Z",
+      "proxima_tentativa": "2026-12-03T08:48:11.767Z",
       "pedido": "tres mosqueteiros (dumas)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:39.640Z"
+      "atualizado_em": "2026-12-01T08:48:11.767Z"
     },
     "in||dumas|1": {
       "status": "erro",
@@ -125,13 +125,14 @@
       "atualizado_em": "2026-11-23T10:13:00.893Z"
     },
     "in|volta mundo|verne|1": {
-      "status": "pendente",
-      "tentativas": 6,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:43.887Z",
+      "status": "concluido",
+      "tentativas": 7,
+      "motivo": null,
+      "proxima_tentativa": null,
       "pedido": "volta mundo (verne)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:43.887Z"
+      "atualizado_em": "2026-12-01T08:48:14.282Z",
+      "fonte": "wikisource"
     },
     "in||verne|2": {
       "status": "concluido",
@@ -145,39 +146,39 @@
     },
     "in|guerra paz|tolstoy/tolstoi|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:47.700Z",
+      "proxima_tentativa": "2026-12-03T08:48:16.281Z",
       "pedido": "guerra paz (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:47.700Z"
+      "atualizado_em": "2026-12-01T08:48:16.281Z"
     },
     "in|anna karenina|tolstoy/tolstoi|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:51.342Z",
+      "proxima_tentativa": "2026-12-03T08:48:18.045Z",
       "pedido": "anna karenina (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:51.342Z"
+      "atualizado_em": "2026-12-01T08:48:18.045Z"
     },
     "in||tolstoy/tolstoi|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:a-morte-de-ivan-ilitch-edicao-exclusiva-amazon-liev-tolstoi-tolstoi-liev: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:51.840Z",
+      "proxima_tentativa": "2026-12-03T08:48:18.358Z",
       "pedido": "obra de (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:51.840Z"
+      "atualizado_em": "2026-12-01T08:48:18.358Z"
     },
     "in|crime castigo|dostoyevsky/dostoievski/dostoevsky|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:crime-e-castigo-1: já existe na biblioteca (Crime E Castigo ( 1)) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:55.794Z",
+      "proxima_tentativa": "2026-12-03T08:48:19.949Z",
       "pedido": "crime castigo (dostoyevsky/dostoievski/dostoevsky)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:55.794Z"
+      "atualizado_em": "2026-12-01T08:48:19.949Z"
     },
     "in||dostoyevsky/dostoievski/dostoevsky|1": {
       "status": "concluido",
@@ -200,39 +201,39 @@
     },
     "in||turgenev/turgueniev|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:56.576Z",
+      "proxima_tentativa": "2026-12-03T08:48:20.322Z",
       "pedido": "obra de (turgenev/turgueniev)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:56.576Z"
+      "atualizado_em": "2026-12-01T08:48:20.322Z"
     },
     "in||chekhov/tchekhov|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:o-candelabro-e-outros-contos-tchekhov-3: sem licença de redistribuição explícita (licenseurl: https://creativecommons.org/licenses/by-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:57.554Z",
+      "proxima_tentativa": "2026-12-03T08:48:20.863Z",
       "pedido": "obra de (chekhov/tchekhov)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:35:57.554Z"
+      "atualizado_em": "2026-12-01T08:48:20.863Z"
     },
     "in|madame bovary|flaubert|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:36:02.509Z",
+      "proxima_tentativa": "2026-12-03T08:48:22.713Z",
       "pedido": "madame bovary (flaubert)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:36:02.509Z"
+      "atualizado_em": "2026-12-01T08:48:22.713Z"
     },
     "in||balzac|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:36:03.327Z",
+      "proxima_tentativa": "2026-12-03T08:48:22.997Z",
       "pedido": "obra de (balzac)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:36:03.327Z"
+      "atualizado_em": "2026-12-01T08:48:22.997Z"
     },
     "in||zola|1": {
       "status": "erro",
@@ -254,12 +255,12 @@
     },
     "in|candido|voltaire|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:36:06.893Z",
+      "proxima_tentativa": "2026-12-03T08:48:24.296Z",
       "pedido": "candido (voltaire)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:36:06.893Z"
+      "atualizado_em": "2026-12-01T08:48:24.296Z"
     },
     "in||daudet|1": {
       "status": "concluido",
@@ -321,12 +322,12 @@
     },
     "br|sertoes|cunha|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:ossertoeseuclide0000dacu: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:baixar-brasiliana-usp_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:ossertoeseuclide0000dacu_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:22.104Z",
+      "proxima_tentativa": "2026-12-03T08:48:01.997Z",
       "pedido": "sertoes (cunha)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-11-29T07:35:22.104Z"
+      "atualizado_em": "2026-12-01T08:48:01.997Z"
     },
     "br|memorias sargento milicias|almeida|1": {
       "status": "concluido",
@@ -622,12 +623,12 @@
     },
     "br|canaa|aranha|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:24.312Z",
+      "proxima_tentativa": "2026-12-03T08:48:03.569Z",
       "pedido": "canaa (aranha)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-11-29T07:35:24.312Z"
+      "atualizado_em": "2026-12-01T08:48:03.569Z"
     },
     "br|urupes|lobato|1": {
       "status": "erro",
@@ -714,21 +715,21 @@
     },
     "br|poesias completas|machado|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:Poesias Completas (Machado de Assis): já existe na biblioteca (Poesias Completas (Machado de Assis)) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:27.004Z",
+      "proxima_tentativa": "2026-12-03T08:48:05.252Z",
       "pedido": "poesias completas (machado)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-11-29T07:35:27.004Z"
+      "atualizado_em": "2026-12-01T08:48:05.252Z"
     },
     "br|eu outras poesias|anjos|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:35:29.169Z",
+      "proxima_tentativa": "2026-12-03T08:48:06.793Z",
       "pedido": "eu outras poesias (anjos)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-11-29T07:35:29.169Z"
+      "atualizado_em": "2026-12-01T08:48:06.793Z"
     },
     "br|tronco ipe|alencar|1": {
       "status": "erro",
@@ -760,12 +761,12 @@
     },
     "in|robinson crusoe|defoe|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-01T07:36:11.524Z",
+      "proxima_tentativa": "2026-12-03T08:48:26.058Z",
       "pedido": "robinson crusoe (defoe)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:36:11.524Z"
+      "atualizado_em": "2026-12-01T08:48:26.058Z"
     },
     "in|gulliver|swift|1": {
       "status": "erro",
@@ -808,12 +809,12 @@
     },
     "in||shakespeare|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-01T07:36:12.055Z",
+      "proxima_tentativa": "2026-12-03T08:48:26.412Z",
       "pedido": "obra de (shakespeare)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-11-29T07:36:12.055Z"
+      "atualizado_em": "2026-12-01T08:48:26.412Z"
     },
     "in|fausto|goethe|1": {
       "status": "concluido",
@@ -1698,40 +1699,54 @@
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-11-30T01:42:37.460Z",
+      "verificado_em": "2026-12-01T08:47:54.976Z",
       "disponivel": false,
       "erro": "HTTP 503",
       "detalhe": "indisponível nesta execução; será testada de novo na próxima"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-11-30T01:42:37.929Z",
+      "verificado_em": "2026-12-01T08:47:55.539Z",
       "disponivel": true,
-      "ms": 571,
+      "ms": 396,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:37.929Z"
+      "ultimo_ok": "2026-12-01T08:47:55.539Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-11-30T01:42:38.604Z",
+      "verificado_em": "2026-12-01T08:47:56.159Z",
       "disponivel": true,
-      "ms": 435,
+      "ms": 301,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:38.604Z"
+      "ultimo_ok": "2026-12-01T08:47:56.159Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-11-30T01:42:38.500Z",
+      "verificado_em": "2026-12-01T08:47:55.935Z",
       "disponivel": true,
-      "ms": 104,
+      "ms": 224,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-11-30T01:42:38.500Z"
+      "ultimo_ok": "2026-12-01T08:47:55.935Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-01T08:47:54.972Z",
+      "fim": "2026-12-01T08:48:26.415Z",
+      "novos": 1,
+      "tentados": 20,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": false,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 65
+    },
     {
       "inicio": "2026-11-30T01:42:37.456Z",
       "fim": "2026-11-30T01:42:40.607Z",
@@ -1927,27 +1942,14 @@
         "adamastor": true
       },
       "total": 49
-    },
-    {
-      "inicio": "2026-11-23T19:19:42.225Z",
-      "fim": "2026-11-23T19:21:27.335Z",
-      "novos": 3,
-      "tentados": 27,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "adamastor": true
-      },
-      "total": 42
     }
   ],
-  "atualizado_em": "2026-11-30T01:42:40.676Z",
+  "atualizado_em": "2026-12-01T08:48:26.417Z",
   "ultima_execucao": {
-    "inicio": "2026-11-30T01:42:37.456Z",
-    "fim": "2026-11-30T01:42:40.607Z",
-    "novos": 0,
-    "tentados": 3,
+    "inicio": "2026-12-01T08:47:54.972Z",
+    "fim": "2026-12-01T08:48:26.415Z",
+    "novos": 1,
+    "tentados": 20,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": false,
@@ -1955,22 +1957,22 @@
       "wikisource": true,
       "adamastor": true
     },
-    "total": 64
+    "total": 65
   },
   "resumo": {
     "meta": 100,
-    "concluidos": 64,
-    "pendentes": 38,
+    "concluidos": 65,
+    "pendentes": 37,
     "erros": 58,
     "bloqueados": 0,
     "por_fonte": {
       "internet-archive": 42,
       "adamastor": 3,
-      "wikisource": 19
+      "wikisource": 20
     },
     "por_categoria": {
       "Brasileiros": "24/40",
-      "Internacionais": "21/40",
+      "Internacionais": "22/40",
       "Filosofia": "9/10",
       "Terror e suspense": "10/10"
     }

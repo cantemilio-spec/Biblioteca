@@ -973,6 +973,33 @@
       "importado_em": "2026-11-24T01:33:38.599Z"
     },
     {
+      "id": "acervo-a-volta-do-mundo-em-oitenta-dias-3-edicao-wika-volta-do-mundo-em-oiten",
+      "chave": "in|volta mundo|verne|1",
+      "catKey": "in",
+      "ids": [
+        "wikisource:A Volta do Mundo em Oitenta Dias (3ª edição)"
+      ],
+      "titulo": "A Volta do Mundo em Oitenta Dias (3ª edição)",
+      "autor": "verne",
+      "categoria": "Internacionais",
+      "idioma": "pt",
+      "genero": "Internacionais",
+      "capa": "public/books/acervo/capas/a-volta-do-mundo-em-oitenta-dias-3-edicao-wika-volta-do-mundo-em-oiten.jpg",
+      "capa_ok": true,
+      "epub": "public/books/acervo/internacionais/a-volta-do-mundo-em-oitenta-dias-3-edicao-wika-volta-do-mundo-em-oiten.epub",
+      "fonte_id": "wikisource",
+      "fonte": "https://pt.wikisource.org/wiki/A_Volta_do_Mundo_em_Oitenta_Dias_(3%C2%AA_edi%C3%A7%C3%A3o)",
+      "origem_download": "https://ws-export.wmcloud.org/?format=epub&lang=pt&page=A%20Volta%20do%20Mundo%20em%20Oitenta%20Dias%20(3%C2%AA%20edi%C3%A7%C3%A3o)",
+      "credito": "Wikisource (pt)",
+      "licenca": "Wikisource em português: conteúdo livre (domínio público ou licença livre CC BY-SA). Atribuição: pt.wikisource.org e colaboradores. Edição/tradução específica não verificada individualmente.",
+      "autorizacao_redistribuicao": true,
+      "traducao_verificada": false,
+      "baixado": true,
+      "tamanho": 816549,
+      "sha256": "04a0dcdf4278cd214458c34b779d1254d7b4bcf818bb241f3717107b2b235e3f",
+      "importado_em": "2026-12-01T08:48:14.282Z"
+    },
+    {
       "id": "acervo-ballada-do-enforcado-wikballada-do-enforcado",
       "chave": "in||wilde|1",
       "catKey": "in",
