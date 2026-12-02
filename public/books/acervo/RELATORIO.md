@@ -1,6 +1,6 @@
 # Relatório: Acervo
 
-Última execução: 2026-12-01T20:23:55.464Z — parou por: fim da lista
+Última execução: 2026-12-02T02:35:21.039Z — parou por: fim da lista
 
 Concluídos **65** | pendentes 37 | com erro 58 | bloqueados (sem direitos/não encontrados) 0
 
