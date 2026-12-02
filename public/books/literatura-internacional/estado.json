@@ -407,21 +407,21 @@
     },
     "fr|fantasma opera|leroux|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:10.026Z",
+      "proxima_tentativa": "2026-12-04T14:35:44.622Z",
       "pedido": "fantasma opera (leroux)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-11-30T13:42:10.026Z"
+      "atualizado_em": "2026-12-02T14:35:44.622Z"
     },
     "fr||leblanc|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:10.653Z",
+      "proxima_tentativa": "2026-12-04T14:35:45.986Z",
       "pedido": "obra de (leblanc)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-11-30T13:42:10.653Z"
+      "atualizado_em": "2026-12-02T14:35:45.986Z"
     },
     "fr||anatole france/france|1": {
       "status": "concluido",
@@ -435,21 +435,21 @@
     },
     "en|orgulho preconceito|austen|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:13.270Z",
+      "proxima_tentativa": "2026-12-04T14:35:47.892Z",
       "pedido": "orgulho preconceito (austen)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:13.270Z"
+      "atualizado_em": "2026-12-02T14:35:47.892Z"
     },
     "en|emma|austen|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:14.833Z",
+      "proxima_tentativa": "2026-12-04T14:35:49.655Z",
       "pedido": "emma (austen)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:14.834Z"
+      "atualizado_em": "2026-12-02T14:35:49.655Z"
     },
     "en||austen|1": {
       "status": "concluido",
@@ -499,12 +499,12 @@
     },
     "en|retrato dorian gray|wilde|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:O Retrato de Dorian Gray: já existe na biblioteca (O Retrato de Dorian Gray) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:16.840Z",
+      "proxima_tentativa": "2026-12-04T14:35:53.893Z",
       "pedido": "retrato dorian gray (wilde)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:16.840Z"
+      "atualizado_em": "2026-12-02T14:35:53.893Z"
     },
     "en||wilde|1": {
       "status": "erro",
@@ -526,21 +526,21 @@
     },
     "en|medico monstro|stevenson|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:18.238Z",
+      "proxima_tentativa": "2026-12-04T14:35:55.930Z",
       "pedido": "medico monstro (stevenson)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:18.238Z"
+      "atualizado_em": "2026-12-02T14:35:55.930Z"
     },
     "en|ilha tesouro|stevenson|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:19.677Z",
+      "proxima_tentativa": "2026-12-04T14:35:59.208Z",
       "pedido": "ilha tesouro (stevenson)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:19.677Z"
+      "atualizado_em": "2026-12-02T14:35:59.208Z"
     },
     "en||stevenson|1": {
       "status": "erro",
@@ -637,12 +637,12 @@
     },
     "en|homem invisivel|wells|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:21.502Z",
+      "proxima_tentativa": "2026-12-04T14:36:01.046Z",
       "pedido": "homem invisivel (wells)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:21.502Z"
+      "atualizado_em": "2026-12-02T14:36:01.046Z"
     },
     "en||wells|1": {
       "status": "concluido",
@@ -665,12 +665,12 @@
     },
     "en|robinson crusoe|defoe|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:23.315Z",
+      "proxima_tentativa": "2026-12-04T14:36:03.293Z",
       "pedido": "robinson crusoe (defoe)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:23.315Z"
+      "atualizado_em": "2026-12-02T14:36:03.293Z"
     },
     "en||defoe|1": {
       "status": "concluido",
@@ -702,12 +702,12 @@
     },
     "en|dracula|stoker|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:dracula-bram-stoker-1897: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:25.109Z",
+      "proxima_tentativa": "2026-12-04T14:36:05.675Z",
       "pedido": "dracula (stoker)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:25.109Z"
+      "atualizado_em": "2026-12-02T14:36:05.675Z"
     },
     "en||conrad|1": {
       "status": "concluido",
@@ -730,12 +730,12 @@
     },
     "en||thackeray|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-02T13:42:25.391Z",
+      "proxima_tentativa": "2026-12-04T14:36:06.136Z",
       "pedido": "obra de (thackeray)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:25.391Z"
+      "atualizado_em": "2026-12-02T14:36:06.136Z"
     },
     "en||hardy|1": {
       "status": "erro",
@@ -748,21 +748,21 @@
     },
     "en||shakespeare|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-02T13:42:25.764Z",
+      "proxima_tentativa": "2026-12-04T14:36:06.494Z",
       "pedido": "obra de (shakespeare)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:25.764Z"
+      "atualizado_em": "2026-12-02T14:36:06.494Z"
     },
     "en||shakespeare|2": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-02T13:42:26.006Z",
+      "proxima_tentativa": "2026-12-04T14:36:06.682Z",
       "pedido": "obra de (shakespeare)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:26.006Z"
+      "atualizado_em": "2026-12-02T14:36:06.682Z"
     },
     "en||haggard|1": {
       "status": "concluido",
@@ -776,12 +776,12 @@
     },
     "en||chesterton|1": {
       "status": "pendente",
-      "tentativas": 6,
+      "tentativas": 7,
       "motivo": "fonte indisponível: internet-archive:g.-k.-chesterton-a-inocencia-do-padre-brown_202310: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-a-sabedoria-do-padre-brown: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-outras-historias-do-padre-brown: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-a-i",
-      "proxima_tentativa": "2026-12-02T13:42:26.790Z",
+      "proxima_tentativa": "2026-12-04T14:36:07.198Z",
       "pedido": "obra de (chesterton)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-11-30T13:42:26.790Z"
+      "atualizado_em": "2026-12-02T14:36:07.198Z"
     },
     "us||poe|1": {
       "status": "erro",
@@ -1390,40 +1390,54 @@
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-12-02T08:49:05.616Z",
+      "verificado_em": "2026-12-02T14:35:41.912Z",
       "disponivel": false,
       "erro": "HTTP 503",
       "detalhe": "indisponível nesta execução; será testada de novo na próxima"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-12-02T08:49:06.065Z",
+      "verificado_em": "2026-12-02T14:35:42.103Z",
       "disponivel": true,
-      "ms": 340,
+      "ms": 323,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-02T08:49:06.065Z"
+      "ultimo_ok": "2026-12-02T14:35:42.103Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-12-02T08:49:06.405Z",
+      "verificado_em": "2026-12-02T14:35:42.426Z",
       "disponivel": true,
-      "ms": 252,
+      "ms": 52,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-02T08:49:06.405Z"
+      "ultimo_ok": "2026-12-02T14:35:42.426Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-12-02T08:49:06.657Z",
+      "verificado_em": "2026-12-02T14:35:42.479Z",
       "disponivel": true,
-      "ms": 3920,
+      "ms": 180,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-02T08:49:06.657Z"
+      "ultimo_ok": "2026-12-02T14:35:42.479Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-02T14:35:41.909Z",
+      "fim": "2026-12-02T14:36:07.200Z",
+      "novos": 0,
+      "tentados": 14,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": false,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 27
+    },
     {
       "inicio": "2026-12-02T08:49:05.611Z",
       "fim": "2026-12-02T08:49:13.501Z",
@@ -1619,28 +1633,14 @@
         "adamastor": true
       },
       "total": 27
-    },
-    {
-      "inicio": "2026-11-25T13:41:13.119Z",
-      "fim": "2026-11-25T13:44:52.143Z",
-      "novos": 0,
-      "tentados": 23,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": true
-      },
-      "total": 27
     }
   ],
-  "atualizado_em": "2026-12-02T08:49:13.503Z",
+  "atualizado_em": "2026-12-02T14:36:07.201Z",
   "ultima_execucao": {
-    "inicio": "2026-12-02T08:49:05.611Z",
-    "fim": "2026-12-02T08:49:13.501Z",
+    "inicio": "2026-12-02T14:35:41.909Z",
+    "fim": "2026-12-02T14:36:07.200Z",
     "novos": 0,
-    "tentados": 1,
+    "tentados": 14,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": false,
