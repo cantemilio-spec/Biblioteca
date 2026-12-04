@@ -406,22 +406,22 @@
       "atualizado_em": "2026-11-25T01:39:36.462Z"
     },
     "fr|fantasma opera|leroux|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:44.622Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "fantasma opera (leroux)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-12-02T14:35:44.622Z"
+      "atualizado_em": "2026-12-04T19:27:46.899Z"
     },
     "fr||leblanc|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:45.986Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:6133: idioma en diferente do esperado (pt) | gutenberg:32854: idioma fr diferente do esperado (pt) | gutenberg:28093: idioma en diferente do esperado (pt) | gutenberg:4014: idioma en diferente do esperado (pt) | gutenberg:40203: idioma en diferente do esperado (pt) | gutenberg:26574: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (leblanc)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-12-02T14:35:45.986Z"
+      "atualizado_em": "2026-12-04T19:28:10.524Z"
     },
     "fr||anatole france/france|1": {
       "status": "concluido",
@@ -434,22 +434,22 @@
       "fonte": "wikisource"
     },
     "en|orgulho preconceito|austen|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:47.892Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "orgulho preconceito (austen)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:35:47.892Z"
+      "atualizado_em": "2026-12-04T19:28:13.268Z"
     },
     "en|emma|austen|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:49.655Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:158: idioma en diferente do esperado (pt) | gutenberg:19839: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "emma (austen)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:35:49.655Z"
+      "atualizado_em": "2026-12-04T19:28:16.528Z"
     },
     "en||austen|1": {
       "status": "concluido",
@@ -498,13 +498,13 @@
       "atualizado_em": "2026-11-25T01:39:43.872Z"
     },
     "en|retrato dorian gray|wilde|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:O Retrato de Dorian Gray: já existe na biblioteca (O Retrato de Dorian Gray) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:53.893Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive: não encontrado | wikisource:O Retrato de Dorian Gray: já existe na biblioteca (O Retrato de Dorian Gray) (decisão anterior) | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "retrato dorian gray (wilde)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:35:53.893Z"
+      "atualizado_em": "2026-12-04T19:28:18.073Z"
     },
     "en||wilde|1": {
       "status": "erro",
@@ -525,22 +525,22 @@
       "atualizado_em": "2026-11-25T01:39:46.381Z"
     },
     "en|medico monstro|stevenson|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:55.930Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "medico monstro (stevenson)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:35:55.930Z"
+      "atualizado_em": "2026-12-04T19:28:19.717Z"
     },
     "en|ilha tesouro|stevenson|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:35:59.208Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "ilha tesouro (stevenson)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:35:59.208Z"
+      "atualizado_em": "2026-12-04T19:28:21.548Z"
     },
     "en||stevenson|1": {
       "status": "erro",
@@ -636,13 +636,13 @@
       "atualizado_em": "2026-11-24T01:35:12.498Z"
     },
     "en|homem invisivel|wells|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:36:01.046Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "homem invisivel (wells)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:01.046Z"
+      "atualizado_em": "2026-12-04T19:28:23.558Z"
     },
     "en||wells|1": {
       "status": "concluido",
@@ -664,13 +664,13 @@
       "atualizado_em": "2026-11-25T01:40:16.622Z"
     },
     "en|robinson crusoe|defoe|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:36:03.293Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:521: idioma en diferente do esperado (pt) | gutenberg:21524: idioma en diferente do esperado (pt) | gutenberg:70841: idioma en diferente do esperado (pt) | gutenberg:22445: idioma en diferente do esperado (pt) | gutenberg:561: idioma en diferente do esperado (pt) | gutenberg:11866: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "robinson crusoe (defoe)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:03.293Z"
+      "atualizado_em": "2026-12-04T19:28:25.984Z"
     },
     "en||defoe|1": {
       "status": "concluido",
@@ -701,13 +701,13 @@
       "atualizado_em": "2026-11-25T01:40:18.194Z"
     },
     "en|dracula|stoker|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive:dracula-bram-stoker-1897: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:36:05.675Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:345: idioma en diferente do esperado (pt) | gutenberg:45839: idioma en diferente do esperado (pt) | gutenberg:19797: idioma en diferente do esperado (pt) | gutenberg:10150: idioma en diferente do esperado (pt) | gutenberg:6534: cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.) | internet-archive:dracula-bram-stoker-1897: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "dracula (stoker)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:05.675Z"
+      "atualizado_em": "2026-12-04T19:28:28.154Z"
     },
     "en||conrad|1": {
       "status": "concluido",
@@ -729,13 +729,13 @@
       "atualizado_em": "2026-11-25T01:40:20.671Z"
     },
     "en||thackeray|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-04T14:36:06.136Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:599: idioma en diferente do esperado (pt) | gutenberg:4558: idioma en diferente do esperado (pt) | gutenberg:7265: idioma en diferente do esperado (pt) | gutenberg:10558: cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.) | gutenberg:897: idioma en diferente do esperado (pt) | gutenberg:2511: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (thackeray)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:06.136Z"
+      "atualizado_em": "2026-12-04T19:28:29.073Z"
     },
     "en||hardy|1": {
       "status": "erro",
@@ -747,22 +747,22 @@
       "atualizado_em": "2026-11-25T01:40:21.891Z"
     },
     "en||shakespeare|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-04T14:36:06.494Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:100: idioma en diferente do esperado (pt) | gutenberg:1513: idioma en diferente do esperado (pt) | gutenberg:49008: idioma en diferente do esperado (pt) | gutenberg:1524: idioma en diferente do esperado (pt) | gutenberg:1533: idioma en diferente do esperado (pt) | gutenberg:1514: idioma en diferente do esperado (pt) | internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possibl",
+      "proxima_tentativa": null,
       "pedido": "obra de (shakespeare)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:06.494Z"
+      "atualizado_em": "2026-12-04T19:28:30.001Z"
     },
     "en||shakespeare|2": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-04T14:36:06.682Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:100: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:1513: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:49008: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:1524: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:1533: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:1514: idioma en diferente do esperado (pt) (decisão anterior) | internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | ",
+      "proxima_tentativa": null,
       "pedido": "obra de (shakespeare)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:06.682Z"
+      "atualizado_em": "2026-12-04T19:28:30.310Z"
     },
     "en||haggard|1": {
       "status": "concluido",
@@ -775,13 +775,13 @@
       "atualizado_em": "2026-11-24T01:35:55.770Z"
     },
     "en||chesterton|1": {
-      "status": "pendente",
-      "tentativas": 7,
-      "motivo": "fonte indisponível: internet-archive:g.-k.-chesterton-a-inocencia-do-padre-brown_202310: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-a-sabedoria-do-padre-brown: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-outras-historias-do-padre-brown: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-a-i",
-      "proxima_tentativa": "2026-12-04T14:36:07.198Z",
+      "status": "bloqueado",
+      "tentativas": 8,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:204: idioma en diferente do esperado (pt) | gutenberg:1695: idioma en diferente do esperado (pt) | gutenberg:223: idioma en diferente do esperado (pt) | gutenberg:1719: idioma en diferente do esperado (pt) | gutenberg:130: idioma en diferente do esperado (pt) | gutenberg:1717: idioma en diferente do esperado (pt) | internet-archive:g.-k.-chesterton-a-inocencia-do-padre-brown_202310: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:g.-k.-chesterton-a-sabedoria-do-padre-brown: sem licença de redistribuiç",
+      "proxima_tentativa": null,
       "pedido": "obra de (chesterton)",
       "categoria": "Literatura Inglesa",
-      "atualizado_em": "2026-12-02T14:36:07.198Z"
+      "atualizado_em": "2026-12-04T19:28:31.175Z"
     },
     "us||poe|1": {
       "status": "erro",
@@ -1385,45 +1385,98 @@
     "internet-archive:a-vida-de-alexandre-o-grande-plutarco_202509": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
     "internet-archive:apequenasereia_201807": "sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/4.0/; possible-copyright-status: n/d)",
     "internet-archive:sophia-de-mello-breyner-andersen-o-nu-na-antiguidade-classica": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
-    "wikisource:Constituição de 1988 da República Federativa do Brasil": "já existe na biblioteca (Constituição de 1988 da República Federativa do Brasil)"
+    "wikisource:Constituição de 1988 da República Federativa do Brasil": "já existe na biblioteca (Constituição de 1988 da República Federativa do Brasil)",
+    "gutenberg:6133": "idioma en diferente do esperado (pt)",
+    "gutenberg:32854": "idioma fr diferente do esperado (pt)",
+    "gutenberg:28093": "idioma en diferente do esperado (pt)",
+    "gutenberg:4014": "idioma en diferente do esperado (pt)",
+    "gutenberg:40203": "idioma en diferente do esperado (pt)",
+    "gutenberg:26574": "idioma en diferente do esperado (pt)",
+    "gutenberg:158": "idioma en diferente do esperado (pt)",
+    "gutenberg:19839": "idioma en diferente do esperado (pt)",
+    "gutenberg:521": "idioma en diferente do esperado (pt)",
+    "gutenberg:21524": "idioma en diferente do esperado (pt)",
+    "gutenberg:70841": "idioma en diferente do esperado (pt)",
+    "gutenberg:22445": "idioma en diferente do esperado (pt)",
+    "gutenberg:561": "idioma en diferente do esperado (pt)",
+    "gutenberg:11866": "idioma en diferente do esperado (pt)",
+    "gutenberg:345": "idioma en diferente do esperado (pt)",
+    "gutenberg:45839": "idioma en diferente do esperado (pt)",
+    "gutenberg:19797": "idioma en diferente do esperado (pt)",
+    "gutenberg:10150": "idioma en diferente do esperado (pt)",
+    "gutenberg:6534": "cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.)",
+    "gutenberg:599": "idioma en diferente do esperado (pt)",
+    "gutenberg:4558": "idioma en diferente do esperado (pt)",
+    "gutenberg:7265": "idioma en diferente do esperado (pt)",
+    "gutenberg:10558": "cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.)",
+    "gutenberg:897": "idioma en diferente do esperado (pt)",
+    "gutenberg:2511": "idioma en diferente do esperado (pt)",
+    "gutenberg:100": "idioma en diferente do esperado (pt)",
+    "gutenberg:1513": "idioma en diferente do esperado (pt)",
+    "gutenberg:49008": "idioma en diferente do esperado (pt)",
+    "gutenberg:1524": "idioma en diferente do esperado (pt)",
+    "gutenberg:1533": "idioma en diferente do esperado (pt)",
+    "gutenberg:1514": "idioma en diferente do esperado (pt)",
+    "gutenberg:204": "idioma en diferente do esperado (pt)",
+    "gutenberg:1695": "idioma en diferente do esperado (pt)",
+    "gutenberg:223": "idioma en diferente do esperado (pt)",
+    "gutenberg:1719": "idioma en diferente do esperado (pt)",
+    "gutenberg:130": "idioma en diferente do esperado (pt)",
+    "gutenberg:1717": "idioma en diferente do esperado (pt)"
   },
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-12-04T13:40:28.950Z",
-      "disponivel": false,
-      "erro": "HTTP 503",
-      "detalhe": "indisponível nesta execução; será testada de novo na próxima"
+      "verificado_em": "2026-12-04T19:27:43.108Z",
+      "disponivel": true,
+      "erro": null,
+      "detalhe": "cadastro RDF respondeu",
+      "ms": 331,
+      "ultimo_ok": "2026-12-04T19:27:43.108Z"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-12-04T13:40:29.487Z",
+      "verificado_em": "2026-12-04T19:27:43.439Z",
       "disponivel": true,
-      "ms": 254,
+      "ms": 340,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T13:40:29.487Z"
+      "ultimo_ok": "2026-12-04T19:27:43.439Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-12-04T13:40:29.741Z",
+      "verificado_em": "2026-12-04T19:27:43.780Z",
       "disponivel": true,
-      "ms": 157,
+      "ms": 260,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T13:40:29.741Z"
+      "ultimo_ok": "2026-12-04T19:27:43.780Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-12-04T13:40:29.898Z",
+      "verificado_em": "2026-12-04T19:27:44.040Z",
       "disponivel": true,
-      "ms": 403,
+      "ms": 348,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T13:40:29.898Z"
+      "ultimo_ok": "2026-12-04T19:27:44.040Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-04T19:27:43.105Z",
+      "fim": "2026-12-04T19:28:31.177Z",
+      "novos": 0,
+      "tentados": 14,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": true,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 27
+    },
     {
       "inicio": "2026-12-04T13:40:28.947Z",
       "fim": "2026-12-04T13:40:33.679Z",
@@ -1619,31 +1672,17 @@
         "adamastor": true
       },
       "total": 27
-    },
-    {
-      "inicio": "2026-11-27T01:41:07.727Z",
-      "fim": "2026-11-27T01:41:31.093Z",
-      "novos": 0,
-      "tentados": 27,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": true
-      },
-      "total": 27
     }
   ],
-  "atualizado_em": "2026-12-04T13:40:33.680Z",
+  "atualizado_em": "2026-12-04T19:28:31.178Z",
   "ultima_execucao": {
-    "inicio": "2026-12-04T13:40:28.947Z",
-    "fim": "2026-12-04T13:40:33.679Z",
+    "inicio": "2026-12-04T19:27:43.105Z",
+    "fim": "2026-12-04T19:28:31.177Z",
     "novos": 0,
-    "tentados": 1,
+    "tentados": 14,
     "parou_por": "fim da lista",
     "fontes": {
-      "gutenberg": false,
+      "gutenberg": true,
       "internet-archive": true,
       "wikisource": true,
       "adamastor": true
@@ -1653,9 +1692,9 @@
   "resumo": {
     "meta": 50,
     "concluidos": 27,
-    "pendentes": 64,
+    "pendentes": 50,
     "erros": 47,
-    "bloqueados": 0,
+    "bloqueados": 14,
     "por_fonte": {
       "wikisource": 22,
       "internet-archive": 5
