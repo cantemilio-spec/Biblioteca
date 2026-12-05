@@ -22,13 +22,13 @@
       "atualizado_em": "2026-11-23T10:11:50.680Z"
     },
     "br|memorial aires|machado|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:memorialAires: EPUB com 67.5 MB excede o limite de 25.0 MB (ou é pequeno demais para ser um livro) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:47.927Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:memorialAires: EPUB com 67.5 MB excede o limite de 25.0 MB (ou é pequeno demais para ser um livro) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "memorial aires (machado)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-12-03T08:57:47.927Z"
+      "atualizado_em": "2026-12-05T15:43:54.618Z"
     },
     "br|helena|machado|1": {
       "status": "concluido",
@@ -79,31 +79,31 @@
       "atualizado_em": "2026-11-23T21:13:46.455Z"
     },
     "in|miseraveis|hugo|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:Os Miseraveis (trad. Justiniano José da Rocha): já existe na biblioteca (Os Miseraveis (trad. Justiniano José da Rocha)) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:59.083Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive: não encontrado | wikisource:Os Miseraveis (trad. Justiniano José da Rocha): já existe na biblioteca (Os Miseraveis (trad. Justiniano José da Rocha)) (decisão anterior) | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "miseraveis (hugo)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:57:59.083Z"
+      "atualizado_em": "2026-12-05T15:44:33.477Z"
     },
     "in|conde monte cristo|dumas|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:03.635Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "conde monte cristo (dumas)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:03.635Z"
+      "atualizado_em": "2026-12-05T15:44:36.201Z"
     },
     "in|tres mosqueteiros|dumas|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:05.813Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "tres mosqueteiros (dumas)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:05.813Z"
+      "atualizado_em": "2026-12-05T15:44:38.992Z"
     },
     "in||dumas|1": {
       "status": "erro",
@@ -145,40 +145,40 @@
       "fonte": "wikisource"
     },
     "in|guerra paz|tolstoy/tolstoi|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:08.227Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "guerra paz (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:08.227Z"
+      "atualizado_em": "2026-12-05T15:44:42.123Z"
     },
     "in|anna karenina|tolstoy/tolstoi|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:10.382Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:1399: idioma en diferente do esperado (pt) | gutenberg:44956: idioma de diferente do esperado (pt) | gutenberg:44957: idioma de diferente do esperado (pt) | gutenberg:13214: idioma nl diferente do esperado (pt) | gutenberg:49487: idioma fi diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "anna karenina (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:10.382Z"
+      "atualizado_em": "2026-12-05T15:44:47.064Z"
     },
     "in||tolstoy/tolstoi|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:a-morte-de-ivan-ilitch-edicao-exclusiva-amazon-liev-tolstoi-tolstoi-liev: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:10.848Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:2600: idioma en diferente do esperado (pt) | gutenberg:1399: idioma en diferente do esperado (pt) (decisão anterior) | gutenberg:64908: idioma en diferente do esperado (pt) | gutenberg:6157: idioma en diferente do esperado (pt) | gutenberg:19681: idioma ru diferente do esperado (pt) | gutenberg:28920: idioma en diferente do esperado (pt) | internet-archive:a-morte-de-ivan-ilitch-edicao-exclusiva-amazon-liev-tolstoi-tolstoi-liev: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: nã",
+      "proxima_tentativa": null,
       "pedido": "obra de (tolstoy/tolstoi)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:10.848Z"
+      "atualizado_em": "2026-12-05T15:44:49.448Z"
     },
     "in|crime castigo|dostoyevsky/dostoievski/dostoevsky|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:crime-e-castigo-1: já existe na biblioteca (Crime E Castigo ( 1)) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:13.354Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:crime-e-castigo-1: já existe na biblioteca (Crime E Castigo ( 1)) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "crime castigo (dostoyevsky/dostoievski/dostoevsky)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:13.355Z"
+      "atualizado_em": "2026-12-05T15:44:53.404Z"
     },
     "in||dostoyevsky/dostoievski/dostoevsky|1": {
       "status": "concluido",
@@ -200,40 +200,40 @@
       "atualizado_em": "2026-11-24T01:33:47.083Z"
     },
     "in||turgenev/turgueniev|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:13.641Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:47935: idioma en diferente do esperado (pt) | gutenberg:30723: idioma en diferente do esperado (pt) | gutenberg:25771: idioma en diferente do esperado (pt) | gutenberg:9911: idioma en diferente do esperado (pt) | gutenberg:56878: idioma en diferente do esperado (pt) | gutenberg:8744: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (turgenev/turgueniev)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:13.641Z"
+      "atualizado_em": "2026-12-05T15:44:55.701Z"
     },
     "in||chekhov/tchekhov|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:o-candelabro-e-outros-contos-tchekhov-3: sem licença de redistribuição explícita (licenseurl: https://creativecommons.org/licenses/by-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:13.957Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:57333: idioma en diferente do esperado (pt) | gutenberg:13415: idioma en diferente do esperado (pt) | gutenberg:1754: idioma en diferente do esperado (pt) | gutenberg:7986: idioma en diferente do esperado (pt) | gutenberg:1756: idioma en diferente do esperado (pt) | gutenberg:6408: idioma en diferente do esperado (pt) | internet-archive:o-candelabro-e-outros-contos-tchekhov-3: sem licença de redistribuição explícita (licenseurl: https://creativecommons.org/licenses/by-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (chekhov/tchekhov)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:13.957Z"
+      "atualizado_em": "2026-12-05T15:45:05.903Z"
     },
     "in|madame bovary|flaubert|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:16.373Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:2413: idioma en diferente do esperado (pt) | gutenberg:14155: idioma fr diferente do esperado (pt) | gutenberg:27575: idioma en diferente do esperado (pt) | gutenberg:48359: idioma fr diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "madame bovary (flaubert)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:16.373Z"
+      "atualizado_em": "2026-12-05T15:45:11.063Z"
     },
     "in||balzac|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:16.665Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:22981: idioma en diferente do esperado (pt) | gutenberg:1237: idioma en diferente do esperado (pt) | gutenberg:1715: idioma en diferente do esperado (pt) | gutenberg:1826: idioma en diferente do esperado (pt) | gutenberg:23060: idioma en diferente do esperado (pt) | gutenberg:1968: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (balzac)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:16.665Z"
+      "atualizado_em": "2026-12-05T15:45:14.256Z"
     },
     "in||zola|1": {
       "status": "erro",
@@ -254,13 +254,13 @@
       "atualizado_em": "2026-11-24T01:33:52.148Z"
     },
     "in|candido|voltaire|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:19.206Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:7109: idioma es diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "candido (voltaire)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:19.206Z"
+      "atualizado_em": "2026-12-05T15:45:17.565Z"
     },
     "in||daudet|1": {
       "status": "concluido",
@@ -321,13 +321,13 @@
       "atualizado_em": "2026-11-23T21:12:08.169Z"
     },
     "br|sertoes|cunha|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:ossertoeseuclide0000dacu: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:baixar-brasiliana-usp_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:ossertoeseuclide0000dacu_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:50.462Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:ossertoeseuclide0000dacu: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:baixar-brasiliana-usp_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:ossertoeseuclide0000dacu_202510: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "sertoes (cunha)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-12-03T08:57:50.462Z"
+      "atualizado_em": "2026-12-05T15:44:23.102Z"
     },
     "br|memorias sargento milicias|almeida|1": {
       "status": "concluido",
@@ -622,13 +622,13 @@
       "atualizado_em": "2026-11-23T21:13:16.990Z"
     },
     "br|canaa|aranha|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:52.045Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "canaa (aranha)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-12-03T08:57:52.045Z"
+      "atualizado_em": "2026-12-05T15:44:26.414Z"
     },
     "br|urupes|lobato|1": {
       "status": "erro",
@@ -714,22 +714,22 @@
       "atualizado_em": "2026-11-23T10:19:37.467Z"
     },
     "br|poesias completas|machado|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource:Poesias Completas (Machado de Assis): já existe na biblioteca (Poesias Completas (Machado de Assis)) (decisão anterior) | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:54.115Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:61653: já existe na biblioteca (Poesias Completas) | internet-archive: não encontrado | wikisource:Poesias Completas (Machado de Assis): já existe na biblioteca (Poesias Completas (Machado de Assis)) (decisão anterior) | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "poesias completas (machado)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-12-03T08:57:54.115Z"
+      "atualizado_em": "2026-12-05T15:44:28.965Z"
     },
     "br|eu outras poesias|anjos|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:57:55.906Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "eu outras poesias (anjos)",
       "categoria": "Brasileiros",
-      "atualizado_em": "2026-12-03T08:57:55.906Z"
+      "atualizado_em": "2026-12-05T15:44:31.306Z"
     },
     "br|tronco ipe|alencar|1": {
       "status": "erro",
@@ -760,13 +760,13 @@
       "atualizado_em": "2026-11-24T01:33:56.476Z"
     },
     "in|robinson crusoe|defoe|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-05T08:58:21.250Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:521: idioma en diferente do esperado (pt) | gutenberg:21524: idioma en diferente do esperado (pt) | gutenberg:70841: idioma en diferente do esperado (pt) | gutenberg:22445: idioma en diferente do esperado (pt) | gutenberg:561: idioma en diferente do esperado (pt) | gutenberg:11866: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "robinson crusoe (defoe)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:21.250Z"
+      "atualizado_em": "2026-12-05T15:45:29.895Z"
     },
     "in|gulliver|swift|1": {
       "status": "erro",
@@ -808,13 +808,13 @@
       "atualizado_em": "2026-11-23T10:20:21.551Z"
     },
     "in||shakespeare|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:hamletdramaemcin25667gut: já existe na biblioteca (Hamlet: Drama em cinco Actos) (decisão anterior) | internet-archive:sonhodumanoited00shakgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status:",
-      "proxima_tentativa": "2026-12-05T08:58:21.597Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:100: idioma en diferente do esperado (pt) | gutenberg:1513: idioma en diferente do esperado (pt) | gutenberg:49008: idioma en diferente do esperado (pt) | gutenberg:1524: idioma en diferente do esperado (pt) | gutenberg:1533: idioma en diferente do esperado (pt) | gutenberg:1514: idioma en diferente do esperado (pt) | internet-archive:romeoejulietapoe00patr: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:romeoejulietapoe00ferruoft: sem licença de redistribuição explícita (licenseurl: nenhuma; possibl",
+      "proxima_tentativa": null,
       "pedido": "obra de (shakespeare)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-03T08:58:21.597Z"
+      "atualizado_em": "2026-12-05T15:45:32.286Z"
     },
     "in|fausto|goethe|1": {
       "status": "concluido",
@@ -1694,45 +1694,107 @@
     "internet-archive:maquiavel-o-principe": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
     "internet-archive:o-principe-texto-integral": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
     "internet-archive:001143485-o-principe_202601": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
-    "internet-archive:colecao-os-pensadores-nicolau-maquiavel_202601": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)"
+    "internet-archive:colecao-os-pensadores-nicolau-maquiavel_202601": "sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d)",
+    "gutenberg:61653": "já existe na biblioteca (Poesias Completas)",
+    "gutenberg:1399": "idioma en diferente do esperado (pt)",
+    "gutenberg:44956": "idioma de diferente do esperado (pt)",
+    "gutenberg:44957": "idioma de diferente do esperado (pt)",
+    "gutenberg:13214": "idioma nl diferente do esperado (pt)",
+    "gutenberg:49487": "idioma fi diferente do esperado (pt)",
+    "gutenberg:2600": "idioma en diferente do esperado (pt)",
+    "gutenberg:64908": "idioma en diferente do esperado (pt)",
+    "gutenberg:6157": "idioma en diferente do esperado (pt)",
+    "gutenberg:19681": "idioma ru diferente do esperado (pt)",
+    "gutenberg:28920": "idioma en diferente do esperado (pt)",
+    "gutenberg:47935": "idioma en diferente do esperado (pt)",
+    "gutenberg:30723": "idioma en diferente do esperado (pt)",
+    "gutenberg:25771": "idioma en diferente do esperado (pt)",
+    "gutenberg:9911": "idioma en diferente do esperado (pt)",
+    "gutenberg:56878": "idioma en diferente do esperado (pt)",
+    "gutenberg:8744": "idioma en diferente do esperado (pt)",
+    "gutenberg:57333": "idioma en diferente do esperado (pt)",
+    "gutenberg:13415": "idioma en diferente do esperado (pt)",
+    "gutenberg:1754": "idioma en diferente do esperado (pt)",
+    "gutenberg:7986": "idioma en diferente do esperado (pt)",
+    "gutenberg:1756": "idioma en diferente do esperado (pt)",
+    "gutenberg:6408": "idioma en diferente do esperado (pt)",
+    "gutenberg:2413": "idioma en diferente do esperado (pt)",
+    "gutenberg:14155": "idioma fr diferente do esperado (pt)",
+    "gutenberg:27575": "idioma en diferente do esperado (pt)",
+    "gutenberg:48359": "idioma fr diferente do esperado (pt)",
+    "gutenberg:22981": "idioma en diferente do esperado (pt)",
+    "gutenberg:1237": "idioma en diferente do esperado (pt)",
+    "gutenberg:1715": "idioma en diferente do esperado (pt)",
+    "gutenberg:1826": "idioma en diferente do esperado (pt)",
+    "gutenberg:23060": "idioma en diferente do esperado (pt)",
+    "gutenberg:1968": "idioma en diferente do esperado (pt)",
+    "gutenberg:7109": "idioma es diferente do esperado (pt)",
+    "gutenberg:521": "idioma en diferente do esperado (pt)",
+    "gutenberg:21524": "idioma en diferente do esperado (pt)",
+    "gutenberg:70841": "idioma en diferente do esperado (pt)",
+    "gutenberg:22445": "idioma en diferente do esperado (pt)",
+    "gutenberg:561": "idioma en diferente do esperado (pt)",
+    "gutenberg:11866": "idioma en diferente do esperado (pt)",
+    "gutenberg:100": "idioma en diferente do esperado (pt)",
+    "gutenberg:1513": "idioma en diferente do esperado (pt)",
+    "gutenberg:49008": "idioma en diferente do esperado (pt)",
+    "gutenberg:1524": "idioma en diferente do esperado (pt)",
+    "gutenberg:1533": "idioma en diferente do esperado (pt)",
+    "gutenberg:1514": "idioma en diferente do esperado (pt)"
   },
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-12-04T02:40:17.259Z",
-      "disponivel": false,
-      "erro": "HTTP 503",
-      "detalhe": "indisponível nesta execução; será testada de novo na próxima"
+      "verificado_em": "2026-12-05T15:43:48.198Z",
+      "disponivel": true,
+      "erro": null,
+      "detalhe": "cadastro RDF respondeu",
+      "ms": 716,
+      "ultimo_ok": "2026-12-05T15:43:48.198Z"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-12-04T02:40:17.747Z",
+      "verificado_em": "2026-12-05T15:43:48.915Z",
       "disponivel": true,
-      "ms": 477,
+      "ms": 766,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T02:40:17.747Z"
+      "ultimo_ok": "2026-12-05T15:43:48.915Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-12-04T02:40:18.313Z",
+      "verificado_em": "2026-12-05T15:43:49.911Z",
       "disponivel": true,
-      "ms": 240,
+      "ms": 1999,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T02:40:18.313Z"
+      "ultimo_ok": "2026-12-05T15:43:49.911Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-12-04T02:40:18.224Z",
+      "verificado_em": "2026-12-05T15:43:49.681Z",
       "disponivel": true,
-      "ms": 89,
+      "ms": 230,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-04T02:40:18.224Z"
+      "ultimo_ok": "2026-12-05T15:43:49.681Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-05T15:43:48.194Z",
+      "fim": "2026-12-05T15:45:32.288Z",
+      "novos": 0,
+      "tentados": 19,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": true,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 65
+    },
     {
       "inicio": "2026-12-04T02:40:17.254Z",
       "fim": "2026-12-04T02:40:32.793Z",
@@ -1928,31 +1990,17 @@
         "adamastor": true
       },
       "total": 64
-    },
-    {
-      "inicio": "2026-11-24T13:36:03.868Z",
-      "fim": "2026-11-24T13:36:22.907Z",
-      "novos": 0,
-      "tentados": 9,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": false
-      },
-      "total": 64
     }
   ],
-  "atualizado_em": "2026-12-04T02:40:32.794Z",
+  "atualizado_em": "2026-12-05T15:45:32.290Z",
   "ultima_execucao": {
-    "inicio": "2026-12-04T02:40:17.254Z",
-    "fim": "2026-12-04T02:40:32.793Z",
+    "inicio": "2026-12-05T15:43:48.194Z",
+    "fim": "2026-12-05T15:45:32.288Z",
     "novos": 0,
-    "tentados": 12,
+    "tentados": 19,
     "parou_por": "fim da lista",
     "fontes": {
-      "gutenberg": false,
+      "gutenberg": true,
       "internet-archive": true,
       "wikisource": true,
       "adamastor": true
@@ -1962,9 +2010,9 @@
   "resumo": {
     "meta": 100,
     "concluidos": 65,
-    "pendentes": 37,
+    "pendentes": 18,
     "erros": 58,
-    "bloqueados": 0,
+    "bloqueados": 19,
     "por_fonte": {
       "internet-archive": 42,
       "adamastor": 3,
