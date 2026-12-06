@@ -846,13 +846,13 @@
       "fonte": "wikisource"
     },
     "in||kafka|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:carta-ao-pai-franz-kafka: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-o-covil-editorial-inquerito: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:franz-kafka-consideracoes-sobre-o-pecado-o-sofrimento-a-esperanca-e-o-verdadeiro-caminho-1992: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encont",
-      "proxima_tentativa": "2026-12-06T02:40:18.942Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:5200: cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.) | gutenberg:22367: idioma de diferente do esperado (pt) | gutenberg:7849: cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.) | gutenberg:69327: idioma de diferente do esperado (pt) | gutenberg:21593: idioma de diferente do esperado (pt) | gutenberg:21989: idioma de diferente do esperado (pt) | internet-archive:carta-ao-pai-franz-kafka: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: ",
+      "proxima_tentativa": null,
       "pedido": "obra de (kafka)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-04T02:40:18.942Z"
+      "atualizado_em": "2026-12-06T07:43:48.992Z"
     },
     "in|primo basilio|queiros/queirós|1": {
       "status": "concluido",
@@ -1001,13 +1001,13 @@
       "atualizado_em": "2026-11-24T07:40:37.859Z"
     },
     "in|peregrinacao|pinto|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:dli.ernet.447925: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:21.327Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:dli.ernet.447925: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "peregrinacao (pinto)",
       "categoria": "Internacionais",
-      "atualizado_em": "2026-12-04T02:40:21.327Z"
+      "atualizado_em": "2026-12-06T07:44:14.071Z"
     },
     "in||castelo branco|1": {
       "status": "erro",
@@ -1029,13 +1029,13 @@
       "atualizado_em": "2026-11-23T10:51:13.469Z"
     },
     "fi|republica|plato/platao|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:platao-trad.-c.-a.-nunes-vi-vii-a-republica_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:isbn-978-972-31-0509-8-250h: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:23.699Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:platao-trad.-c.-a.-nunes-vi-vii-a-republica_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:isbn-978-972-31-0509-8-250h: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "republica (plato/platao)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:23.699Z"
+      "atualizado_em": "2026-12-06T07:44:16.503Z"
     },
     "fi||plato/platao|1": {
       "status": "concluido",
@@ -1048,13 +1048,13 @@
       "fonte": "wikisource"
     },
     "fi||plato/platao|2": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:escritos-completos-de-platao: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platonispoliteiaab: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platao-trad.-c.-a.-nunes-vi-vii-a-republica_202509: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platao-gorgias: sem licença de redistribuição explícita (licenseu",
-      "proxima_tentativa": "2026-12-06T02:40:24.215Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:1497: idioma en diferente do esperado (pt) | gutenberg:1600: idioma en diferente do esperado (pt) | gutenberg:1656: idioma en diferente do esperado (pt) | gutenberg:1636: idioma en diferente do esperado (pt) | gutenberg:1658: idioma en diferente do esperado (pt) | gutenberg:1672: idioma en diferente do esperado (pt) | internet-archive:escritos-completos-de-platao: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:platonispoliteiaab: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-",
+      "proxima_tentativa": null,
       "pedido": "obra de (plato/platao)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:24.215Z"
+      "atualizado_em": "2026-12-06T07:44:17.184Z"
     },
     "fi||aristotle/aristoteles|1": {
       "status": "concluido",
@@ -1067,13 +1067,13 @@
       "fonte": "internet-archive"
     },
     "fi|meditacoes|aurelius/aurelio|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:26.716Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "meditacoes (aurelius/aurelio)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:26.716Z"
+      "atualizado_em": "2026-12-06T07:44:18.762Z"
     },
     "fi||seneca|1": {
       "status": "concluido",
@@ -1086,13 +1086,13 @@
       "atualizado_em": "2026-11-23T10:51:56.795Z"
     },
     "fi||epictetus/epicteto|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:OEncheiridionDeEpictetoEdicaoBilingue: sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/3.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:a-arte-de-viver: EPUB com 38.4 MB excede o limite de 25.0 MB (ou é pequeno demais para ser um livro) (decisão anterior) | internet-archive:manualdeepictto00epicgoog: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: NOT_IN_COPYRIGHT) (decisão anterior) | internet-archive:enchbifinal26.04.12: sem licença de red",
-      "proxima_tentativa": "2026-12-06T02:40:27.244Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:45109: idioma en diferente do esperado (pt) | gutenberg:10661: idioma en diferente do esperado (pt) | gutenberg:871: idioma en diferente do esperado (pt) | gutenberg:39855: idioma en diferente do esperado (pt) | gutenberg:16620: idioma fi diferente do esperado (pt) | internet-archive:OEncheiridionDeEpictetoEdicaoBilingue: sem licença de redistribuição explícita (licenseurl: http://creativecommons.org/licenses/by-nc-nd/3.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:a-arte-de-viver: EPUB com 38.4 MB excede o limite de 25.0 MB (ou é pequeno demais para ser u",
+      "proxima_tentativa": null,
       "pedido": "obra de (epictetus/epicteto)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:27.244Z"
+      "atualizado_em": "2026-12-06T07:44:19.258Z"
     },
     "fi|discurso metodo|descartes|1": {
       "status": "concluido",
@@ -1105,13 +1105,13 @@
       "atualizado_em": "2026-11-23T10:52:00.072Z"
     },
     "fi|etica|spinoza/espinosa|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:spinozabaruch.eticaautenticaeditora: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:28.745Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:spinozabaruch.eticaautenticaeditora: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "etica (spinoza/espinosa)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:28.745Z"
+      "atualizado_em": "2026-12-06T07:44:21.555Z"
     },
     "fi||kant|1": {
       "status": "erro",
@@ -1143,22 +1143,22 @@
       "fonte": "wikisource"
     },
     "fi|principe|machiavelli/maquiavel|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:001143485-o-principe_202601: sem licença de redistribuição explícita (licenseurl: nenhuma; possibl",
-      "proxima_tentativa": "2026-12-06T02:40:30.104Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg: não encontrado | internet-archive:MaquiavelOPrincipe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:o-principe-texto-integral: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:maquiavel-o-principe: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:001143485-o-principe_202601: sem licença de redistribuição explícita (licenseurl: nenhuma;",
+      "proxima_tentativa": null,
       "pedido": "principe (machiavelli/maquiavel)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:30.104Z"
+      "atualizado_em": "2026-12-06T07:44:23.863Z"
     },
     "fi|contrato social|rousseau|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:31.808Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "contrato social (rousseau)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:31.808Z"
+      "atualizado_em": "2026-12-06T07:44:25.245Z"
     },
     "fi||schopenhauer|1": {
       "status": "erro",
@@ -1188,22 +1188,22 @@
       "atualizado_em": "2026-11-24T13:36:18.174Z"
     },
     "fi||locke|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:32.111Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:7370: idioma en diferente do esperado (pt) | gutenberg:10615: idioma en diferente do esperado (pt) | gutenberg:10616: idioma en diferente do esperado (pt) | gutenberg:27786: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (locke)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:32.111Z"
+      "atualizado_em": "2026-12-06T07:44:25.848Z"
     },
     "fi||hobbes|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:32.440Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:3207: idioma en diferente do esperado (pt) | gutenberg:27997: idioma en diferente do esperado (pt) | gutenberg:73877: idioma en diferente do esperado (pt) | gutenberg:74236: idioma en diferente do esperado (pt) | gutenberg:73957: idioma en diferente do esperado (pt) | gutenberg:76650: idioma en diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "obra de (hobbes)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:32.440Z"
+      "atualizado_em": "2026-12-06T07:44:26.436Z"
     },
     "fi||brito|1": {
       "status": "erro",
@@ -1263,13 +1263,13 @@
       "fonte": "wikisource"
     },
     "fi||bacon|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive:epdf.tips_o-progresso-do-conhecimento: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:bacon-a-sabedoria-dos-antigosrev: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T02:40:32.789Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:575: idioma en diferente do esperado (pt) | gutenberg:45988: idioma en diferente do esperado (pt) | gutenberg:2434: idioma en diferente do esperado (pt) | gutenberg:5500: idioma en diferente do esperado (pt) | gutenberg:56463: idioma en diferente do esperado (pt) | gutenberg:32449: idioma en diferente do esperado (pt) | internet-archive:epdf.tips_o-progresso-do-conhecimento: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:bacon-a-sabedoria-dos-antigosrev: sem licença de redistribuição explícita (licen",
+      "proxima_tentativa": null,
       "pedido": "obra de (bacon)",
       "categoria": "Filosofia",
-      "atualizado_em": "2026-12-04T02:40:32.789Z"
+      "atualizado_em": "2026-12-06T07:44:26.966Z"
     },
     "te|dracula|stoker|1": {
       "status": "pendente",
@@ -1740,47 +1740,94 @@
     "gutenberg:49008": "idioma en diferente do esperado (pt)",
     "gutenberg:1524": "idioma en diferente do esperado (pt)",
     "gutenberg:1533": "idioma en diferente do esperado (pt)",
-    "gutenberg:1514": "idioma en diferente do esperado (pt)"
+    "gutenberg:1514": "idioma en diferente do esperado (pt)",
+    "gutenberg:5200": "cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.)",
+    "gutenberg:22367": "idioma de diferente do esperado (pt)",
+    "gutenberg:7849": "cadastro não diz domínio público (Copyrighted. Read the copyright notice inside this book for details.)",
+    "gutenberg:69327": "idioma de diferente do esperado (pt)",
+    "gutenberg:21593": "idioma de diferente do esperado (pt)",
+    "gutenberg:21989": "idioma de diferente do esperado (pt)",
+    "gutenberg:1497": "idioma en diferente do esperado (pt)",
+    "gutenberg:1600": "idioma en diferente do esperado (pt)",
+    "gutenberg:1656": "idioma en diferente do esperado (pt)",
+    "gutenberg:1636": "idioma en diferente do esperado (pt)",
+    "gutenberg:1658": "idioma en diferente do esperado (pt)",
+    "gutenberg:1672": "idioma en diferente do esperado (pt)",
+    "gutenberg:45109": "idioma en diferente do esperado (pt)",
+    "gutenberg:10661": "idioma en diferente do esperado (pt)",
+    "gutenberg:871": "idioma en diferente do esperado (pt)",
+    "gutenberg:39855": "idioma en diferente do esperado (pt)",
+    "gutenberg:16620": "idioma fi diferente do esperado (pt)",
+    "gutenberg:7370": "idioma en diferente do esperado (pt)",
+    "gutenberg:10615": "idioma en diferente do esperado (pt)",
+    "gutenberg:10616": "idioma en diferente do esperado (pt)",
+    "gutenberg:27786": "idioma en diferente do esperado (pt)",
+    "gutenberg:3207": "idioma en diferente do esperado (pt)",
+    "gutenberg:27997": "idioma en diferente do esperado (pt)",
+    "gutenberg:73877": "idioma en diferente do esperado (pt)",
+    "gutenberg:74236": "idioma en diferente do esperado (pt)",
+    "gutenberg:73957": "idioma en diferente do esperado (pt)",
+    "gutenberg:76650": "idioma en diferente do esperado (pt)",
+    "gutenberg:575": "idioma en diferente do esperado (pt)",
+    "gutenberg:45988": "idioma en diferente do esperado (pt)",
+    "gutenberg:2434": "idioma en diferente do esperado (pt)",
+    "gutenberg:5500": "idioma en diferente do esperado (pt)",
+    "gutenberg:56463": "idioma en diferente do esperado (pt)",
+    "gutenberg:32449": "idioma en diferente do esperado (pt)"
   },
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-12-05T15:43:48.198Z",
+      "verificado_em": "2026-12-06T07:43:47.240Z",
       "disponivel": true,
       "erro": null,
       "detalhe": "cadastro RDF respondeu",
-      "ms": 716,
-      "ultimo_ok": "2026-12-05T15:43:48.198Z"
+      "ms": 351,
+      "ultimo_ok": "2026-12-06T07:43:47.240Z"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-12-05T15:43:48.915Z",
+      "verificado_em": "2026-12-06T07:43:47.592Z",
       "disponivel": true,
-      "ms": 766,
+      "ms": 379,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-05T15:43:48.915Z"
+      "ultimo_ok": "2026-12-06T07:43:47.592Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-12-05T15:43:49.911Z",
+      "verificado_em": "2026-12-06T07:43:48.171Z",
       "disponivel": true,
-      "ms": 1999,
+      "ms": 75,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-05T15:43:49.911Z"
+      "ultimo_ok": "2026-12-06T07:43:48.171Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-12-05T15:43:49.681Z",
+      "verificado_em": "2026-12-06T07:43:47.971Z",
       "disponivel": true,
-      "ms": 230,
+      "ms": 200,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-05T15:43:49.681Z"
+      "ultimo_ok": "2026-12-06T07:43:47.971Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-06T07:43:47.235Z",
+      "fim": "2026-12-06T07:44:26.970Z",
+      "novos": 0,
+      "tentados": 12,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": true,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 65
+    },
     {
       "inicio": "2026-12-05T15:43:48.194Z",
       "fim": "2026-12-05T15:45:32.288Z",
@@ -1976,28 +2023,14 @@
         "adamastor": true
       },
       "total": 64
-    },
-    {
-      "inicio": "2026-11-25T01:39:00.862Z",
-      "fim": "2026-11-25T01:39:32.593Z",
-      "novos": 0,
-      "tentados": 20,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": true
-      },
-      "total": 64
     }
   ],
-  "atualizado_em": "2026-12-05T15:45:32.290Z",
+  "atualizado_em": "2026-12-06T07:44:26.972Z",
   "ultima_execucao": {
-    "inicio": "2026-12-05T15:43:48.194Z",
-    "fim": "2026-12-05T15:45:32.288Z",
+    "inicio": "2026-12-06T07:43:47.235Z",
+    "fim": "2026-12-06T07:44:26.970Z",
     "novos": 0,
-    "tentados": 19,
+    "tentados": 12,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": true,
@@ -2010,9 +2043,9 @@
   "resumo": {
     "meta": 100,
     "concluidos": 65,
-    "pendentes": 18,
+    "pendentes": 6,
     "erros": 58,
-    "bloqueados": 19,
+    "bloqueados": 31,
     "por_fonte": {
       "internet-archive": 42,
       "adamastor": 3,
