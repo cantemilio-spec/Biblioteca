@@ -1,8 +1,8 @@
 # Relatório: Literatura internacional
 
-Última execução: 2026-12-06T07:45:29.270Z — parou por: fim da lista
+Última execução: 2026-12-06T20:38:41.152Z — parou por: fim da lista
 
-Concluídos **27** | pendentes 1 | com erro 47 | bloqueados (sem direitos/não encontrados) 63
+Concluídos **27** | pendentes 0 | com erro 47 | bloqueados (sem direitos/não encontrados) 64
 
 Fontes: Project Gutenberg: disponível · Internet Archive: disponível · Wikisource (pt): disponível · Projecto Adamastor: disponível
 
@@ -71,7 +71,7 @@ Fontes: Project Gutenberg: disponível · Internet Archive: disponível · Wikis
 - **obra de (zola)** (Literatura Francesa) — erro: internet-archive: não encontrado | wikisource:A Carne: já importado | wikisource:Dormindo...: download falhou (exportação vazia ou muito pequena para ser um livro)
 - **obra de (maupassant)** (Literatura Francesa) — erro: internet-archive: não encontrado | wikisource:Meu conto de Maupassant: download falhou (exportação vazia ou muito pequena para ser um livro) | wikisource:Urupês (5ª edição): já existe na biblioteca (Urupês (5ª edição)) (decisão anterior) | wikisource:Um romancista: download falhou (exportação vazia ou muito pequena para ser um livro) | wikisource:A Sra. D. Albertina Berta: download falhou (exportação vazia ou muito pequena para ser um livro)
 - **obra de (maupassant)** (Literatura Francesa) — erro: internet-archive: não encontrado | wikisource:Meu conto de Maupassant: download falhou (exportação vazia ou muito pequena para ser um livro) | wikisource:Urupês (5ª edição): já existe na biblioteca (Urupês (5ª edição)) (decisão anterior) | wikisource:Um romancista: download falhou (exportação vazia ou muito pequena para ser um livro) | wikisource:A Sra. D. Albertina Berta: download falhou (exportação vazia ou muito pequena para ser um livro) | adamastor: não encontrado
-- **candido (voltaire)** (Literatura Francesa) — pendente: fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
+- **candido (voltaire)** (Literatura Francesa) — bloqueado: direitos não comprovados ou duplicata: gutenberg:7109: idioma es diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado
 - **obra de (moliere/molière)** (Literatura Francesa) — erro: internet-archive:omedicoforac00moli: sem licença de redistribuição explícita (licenseurl: nenhuma; possible-copyright-status: n/d) (decisão anterior) | internet-archive:teatro-o-tartufo-moliere: sem licença de redistribuição explícita (licenseurl: https://creativecommons.org/licenses/by-nc-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | internet-archive:moliere-don-juan: sem licença de redistribuição explícita (licenseurl: https://creativecommons.org/licenses/by-nc-nd/4.0/; possible-copyright-status: n/d) (decisão anterior) | wikisource:A atualidade do teatro entre nós: download 
 - **obra de (daudet)** (Literatura Francesa) — erro: internet-archive: não encontrado | wikisource:Violeiros do norte (1925): já existe na biblioteca (Violeiros do norte (1925)) (decisão anterior) | wikisource:Ritmos da noite: download falhou (exportação vazia ou muito pequena para ser um livro) | wikisource:A Sra. D. Albertina Berta: download falhou (exportação vazia ou muito pequena para ser um livro) | adamastor: não encontrado
 - **fantasma opera (leroux)** (Literatura Francesa) — bloqueado: gutenberg: não encontrado | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado

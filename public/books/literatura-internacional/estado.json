@@ -379,13 +379,13 @@
       "atualizado_em": "2026-11-25T01:39:34.527Z"
     },
     "fr|candido|voltaire|1": {
-      "status": "pendente",
-      "tentativas": 8,
-      "motivo": "fonte indisponível: internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
-      "proxima_tentativa": "2026-12-06T13:40:33.552Z",
+      "status": "bloqueado",
+      "tentativas": 9,
+      "motivo": "direitos não comprovados ou duplicata: gutenberg:7109: idioma es diferente do esperado (pt) | internet-archive: não encontrado | wikisource: não encontrado | adamastor: não encontrado",
+      "proxima_tentativa": null,
       "pedido": "candido (voltaire)",
       "categoria": "Literatura Francesa",
-      "atualizado_em": "2026-12-04T13:40:33.552Z"
+      "atualizado_em": "2026-12-06T20:38:41.140Z"
     },
     "fr||moliere/molière|1": {
       "status": "erro",
@@ -1554,47 +1554,62 @@
     "gutenberg:2413": "idioma en diferente do esperado (pt)",
     "gutenberg:14155": "idioma fr diferente do esperado (pt)",
     "gutenberg:27575": "idioma en diferente do esperado (pt)",
-    "gutenberg:48359": "idioma fr diferente do esperado (pt)"
+    "gutenberg:48359": "idioma fr diferente do esperado (pt)",
+    "gutenberg:7109": "idioma es diferente do esperado (pt)"
   },
   "fontes": {
     "gutenberg": {
       "nome": "Project Gutenberg",
-      "verificado_em": "2026-12-06T07:44:27.040Z",
+      "verificado_em": "2026-12-06T20:38:29.818Z",
       "disponivel": true,
       "erro": null,
       "detalhe": "cadastro RDF respondeu",
-      "ms": 140,
-      "ultimo_ok": "2026-12-06T07:44:27.040Z"
+      "ms": 270,
+      "ultimo_ok": "2026-12-06T20:38:29.818Z"
     },
     "internet-archive": {
       "nome": "Internet Archive",
-      "verificado_em": "2026-12-06T07:44:27.180Z",
+      "verificado_em": "2026-12-06T20:38:30.089Z",
       "disponivel": true,
-      "ms": 308,
+      "ms": 334,
       "detalhe": "advancedsearch respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-06T07:44:27.180Z"
+      "ultimo_ok": "2026-12-06T20:38:30.089Z"
     },
     "wikisource": {
       "nome": "Wikisource (pt)",
-      "verificado_em": "2026-12-06T07:44:27.488Z",
+      "verificado_em": "2026-12-06T20:38:30.423Z",
       "disponivel": true,
-      "ms": 51,
+      "ms": 139,
       "detalhe": "API respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-06T07:44:27.488Z"
+      "ultimo_ok": "2026-12-06T20:38:30.423Z"
     },
     "adamastor": {
       "nome": "Projecto Adamastor",
-      "verificado_em": "2026-12-06T07:44:27.540Z",
+      "verificado_em": "2026-12-06T20:38:30.562Z",
       "disponivel": true,
-      "ms": 228,
+      "ms": 235,
       "detalhe": "site respondeu",
       "erro": null,
-      "ultimo_ok": "2026-12-06T07:44:27.540Z"
+      "ultimo_ok": "2026-12-06T20:38:30.562Z"
     }
   },
   "execucoes": [
+    {
+      "inicio": "2026-12-06T20:38:29.816Z",
+      "fim": "2026-12-06T20:38:41.152Z",
+      "novos": 0,
+      "tentados": 1,
+      "parou_por": "fim da lista",
+      "fontes": {
+        "gutenberg": true,
+        "internet-archive": true,
+        "wikisource": true,
+        "adamastor": true
+      },
+      "total": 27
+    },
     {
       "inicio": "2026-12-06T07:44:27.036Z",
       "fim": "2026-12-06T07:45:29.270Z",
@@ -1790,28 +1805,14 @@
         "adamastor": true
       },
       "total": 27
-    },
-    {
-      "inicio": "2026-11-28T13:21:18.292Z",
-      "fim": "2026-11-28T13:21:39.455Z",
-      "novos": 0,
-      "tentados": 14,
-      "parou_por": "fim da lista",
-      "fontes": {
-        "gutenberg": false,
-        "internet-archive": true,
-        "wikisource": true,
-        "adamastor": true
-      },
-      "total": 27
     }
   ],
-  "atualizado_em": "2026-12-06T07:45:29.272Z",
+  "atualizado_em": "2026-12-06T20:38:41.153Z",
   "ultima_execucao": {
-    "inicio": "2026-12-06T07:44:27.036Z",
-    "fim": "2026-12-06T07:45:29.270Z",
+    "inicio": "2026-12-06T20:38:29.816Z",
+    "fim": "2026-12-06T20:38:41.152Z",
     "novos": 0,
-    "tentados": 22,
+    "tentados": 1,
     "parou_por": "fim da lista",
     "fontes": {
       "gutenberg": true,
@@ -1824,9 +1825,9 @@
   "resumo": {
     "meta": 50,
     "concluidos": 27,
-    "pendentes": 1,
+    "pendentes": 0,
     "erros": 47,
-    "bloqueados": 63,
+    "bloqueados": 64,
     "por_fonte": {
       "wikisource": 22,
       "internet-archive": 5
