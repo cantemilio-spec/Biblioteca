@@ -52,9 +52,9 @@ mark.hl[data-note]{border-bottom:2px solid currentColor}
 .flip{position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden}
 .cl-a{position:absolute;inset:0;overflow:hidden;will-change:transform}
 .cl-pg{position:absolute;inset:0;background:var(--bg);will-change:transform}
-.cl-f{position:absolute;top:0;bottom:0;left:0;width:100%;transform-origin:100% 50%;will-change:transform;overflow:hidden}
-.cl-fb{position:absolute;inset:0;opacity:.74;background:linear-gradient(to left,rgba(0,0,0,.30),rgba(255,255,255,.10) 26%,rgba(0,0,0,.08) 92%,rgba(0,0,0,.18)),var(--bg)}
-.cl-fm{position:absolute;inset:0;opacity:.2;transform:scaleX(-1);filter:blur(.3px)}
+.cl-a::after{content:"";position:absolute;top:0;bottom:0;right:0;width:44px;background:linear-gradient(to left,rgba(0,0,0,.15),rgba(0,0,0,0));pointer-events:none}
+.cl-f{position:absolute;top:0;bottom:0;left:0;width:100%;transform-origin:100% 50%;will-change:transform;overflow:hidden;box-shadow:-5px 0 12px rgba(0,0,0,.2)}
+.cl-fb{position:absolute;inset:0;opacity:1;background:linear-gradient(to left,rgba(0,0,0,.30),rgba(255,255,255,.10) 26%,rgba(0,0,0,.08) 92%,rgba(0,0,0,.18)),var(--bg)}
 .cl-s{position:absolute;top:0;bottom:0;left:100%;width:72px;background:linear-gradient(to right,rgba(0,0,0,.30),rgba(0,0,0,.08) 55%,rgba(0,0,0,0));will-change:transform}
 .fsh{background:linear-gradient(to right,rgba(0,0,0,0) 35%,rgba(0,0,0,.3))}
 .bsh{background:linear-gradient(to left,rgba(0,0,0,.34),rgba(0,0,0,0) 60%)}
@@ -93,7 +93,9 @@ async function start(root, bookId) {
   const selBar = h('div', { class: 'r-selbar', hidden: true, role: 'toolbar', 'aria-label': 'Marcar trecho' });
   const tocPanel = h('aside', { class: 'r-panel toc', hidden: true, 'aria-label': 'Sumário' });
   const setPanel = h('aside', { class: 'r-panel settings', hidden: true, 'aria-label': 'Ajustes de leitura' });
-  const status = h('div', { class: 'r-status', 'aria-hidden': 'true' });
+  const goBtn = h('button', { class: 'r-gobtn', type: 'button', 'aria-label': 'Ir para outra página do livro', 'aria-expanded': 'false' });
+  const goPanel = h('aside', { class: 'r-panel goto', hidden: true, 'aria-label': 'Ir para' });
+  const status = h('div', { class: 'r-status' }, goBtn);
   const top = h('header', { class: 'r-top' },
     h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Voltar à biblioteca', onclick: () => { location.hash = backHash; } }, icon('back')),
     h('div', { class: 'r-title' }, book.title), bmBtn, setBtn, moreBtn);
@@ -101,7 +103,7 @@ async function start(root, bookId) {
   // Volta para a aba da Biblioteca de onde o livro foi aberto (livros do acervo/nuvem); arquivos importados voltam a "Meus arquivos".
   let lastTab = ''; try { lastTab = sessionStorage.getItem('bd-hub') || ''; } catch { /* sem sessionStorage */ }
   const backHash = ['estante', 'acervo', 'literatura', 'adamastor'].includes(book.source) ? (/^#(todos|estante|categorias|favoritos|recentes)$/.test(lastTab) ? lastTab : '#todos') : '#biblioteca';
-  const reader = h('div', { class: 'reader' }, h('div', { class: 'r-stage' }, iframe), status, top, bottom, tocPanel, setPanel, annPanel, selBar);
+  const reader = h('div', { class: 'reader' }, h('div', { class: 'r-stage' }, iframe), status, top, bottom, tocPanel, setPanel, annPanel, goPanel, selBar);
   // áreas seguras (notch, barra de gestos, cantos arredondados): lidas por um elemento-sonda e somadas ao layout do texto
   const probe = h('div', { class: 'r-probe', 'aria-hidden': 'true', style: 'position:absolute;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)' });
   const handle = h('button', { class: 'r-handle', type: 'button', 'aria-label': 'Mostrar controles', onclick: () => showChrome(true) }, h('span'));
@@ -162,24 +164,27 @@ async function start(root, bookId) {
   }
 
   /* ---------- efeito Curl (virar folha) ---------- */
+  // Uma única cópia do capítulo (a folha que vira), criada só quando a virada começa e descartada ao terminar.
+  // O estado da folha é um número t (0 = plana, cobrindo a página; 1 = totalmente virada). O dedo controla t em tempo real; ao soltar,
+  // a folha conclui ou volta conforme distância e velocidade. Só transform/opacity (compositor), sem 3D real: estável no Safari/iOS.
+  // Geometria: A recorta a página atual até a linha de dobra f = W(1-t); F é o verso da folha (entre 2f-W e f); S é a sombra da dobra sobre a página de baixo.
   let leaf = null;
-  function endFlip() {
+  const FOLD_RANGE = 0.85; // fração da largura que o dedo percorre para virar a folha por completo
+  const shadowOp = (t) => 0.9 * Math.min(1, t * 6, (1 - t) * 6);
+  const leafFrames = (L, t) => ({ A: `translateX(${-L.W * t}px)`, P: `translateX(${L.W * t}px)`, F: `translateX(${-L.W * t}px) scaleX(${t})`, S: `translateX(${-L.W * t}px)` });
+  function leafSet(L, t) {
+    L.t = t; const f = leafFrames(L, t);
+    L.A.style.transform = f.A; L.P.style.transform = f.P; L.F.style.transform = f.F; L.S.style.transform = f.S; L.S.style.opacity = String(shadowOp(t));
+  }
+  function endFlip() { // encerra na hora (novo toque, relayout, troca de capítulo): aplica o resultado já decidido, ou cancela se o dedo ainda arrastava
     if (!leaf) return;
-    const l = leaf; leaf = null;
-    l.anims.forEach((a) => { try { a.cancel(); } catch { /* já terminou */ } });
-    l.el.remove(); l.done?.();
+    const L = leaf; leaf = null;
+    L.anims.forEach((a) => { try { a.cancel(); } catch { /* já terminou */ } });
+    L.wrap.remove(); L.done?.();
   }
   const flipOK = () => paged() && prefs.effect === 'curl' && !reduceMotion && st.pages <= 200 && typeof v.animate === 'function';
-  function flipTo(p, dir) {
+  function leafBegin(dir, p) {
     endFlip();
-    p = Math.min(Math.max(0, p), st.pages - 1);
-    if (p === st.page) return;
-    if (!flipOK()) { setPage(p, { user: true }); return; }
-    try { flipAnim(p, dir); } catch { endFlip(); setPage(p, { user: true }); }
-  }
-  // Curl: a folha atual é dobrada a partir da borda direita (ou desdobrada, ao voltar). Só transform (compositor) e UMA cópia da página:
-  // A recorta a página até a linha da dobra f; F é o verso da folha (papel + sombreado) entre 2f-W e f; S é a sombra da dobra sobre a página de baixo.
-  function flipAnim(p, dir) {
     const shown = dir === 'next' ? st.page : p; // página que está na folha
     const W = doc.documentElement.clientWidth || 1;
     const mk = (cls, parent) => { const e = doc.createElement('div'); e.className = cls; parent?.append(e); return e; };
@@ -188,21 +193,33 @@ async function start(root, bookId) {
     const cc = c.cloneNode(true); cc.style.cssText = `${c.style.cssText};transition:none;transform:translateX(${-shown * st.stride}px)`;
     cc.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id')); cc.id = 'c'; // ids repetidos não podem roubar âncoras do livro real
     vv.append(cc); P.append(vv);
-    mk('cl-fb', F); const M = mk('cl-fm', F); // verso da folha: papel translúcido com o texto espelhado (o texto da página de baixo aparece através)
-    const vm = vv.cloneNode(true); vm.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id')); vm.style.background = 'transparent'; M.append(vm);
+    mk('cl-fb', F);
     doc.body.append(wrap);
-    const o = { duration: 520, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'both', direction: dir === 'next' ? 'normal' : 'reverse' };
-    const anims = [
-      A.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${-W}px)` }], o),
-      P.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${W}px)` }], o),
-      F.animate([{ transform: 'translateX(0) scaleX(0)' }, { transform: `translateX(${-W}px) scaleX(1)` }], o),
-      S.animate([{ transform: 'translateX(0)', opacity: 0.9 }, { transform: `translateX(${-W}px)`, opacity: 0.9 }], o),
-    ];
-    leaf = { el: wrap, anims, done: dir === 'next' ? null : () => setPage(p, { user: true }) };
-    if (dir === 'next') setPage(p, { user: true }); // a página nova já está por baixo enquanto a folha se dobra
-    const mine = leaf;
-    anims[0].finished.then(() => { if (leaf === mine) endFlip(); }).catch(() => {});
-    setTimeout(() => { if (leaf === mine) endFlip(); }, 900); // rede de segurança (WebKit pode não concluir a animação)
+    const L = { dir, p, W, wrap, A, P, F, S, t: dir === 'next' ? 0 : 1, anims: [], done: null };
+    L.done = () => { if (dir === 'next') c.style.transform = `translateX(${-st.page * st.stride}px)`; }; // arrasto cancelado: a página de baixo volta à atual
+    leafSet(L, L.t);
+    if (dir === 'next') c.style.transform = `translateX(${-p * st.stride}px)`; // a página nova já fica por baixo enquanto a folha se dobra (sem transição no modo Curl)
+    leaf = L; return L;
+  }
+  // Conclui (complete) ou devolve a folha. vel: velocidade do dedo em px/ms a favor da virada (0 para toque/tecla).
+  function leafSettle(L, complete, vel = 0) {
+    const to = complete ? (L.dir === 'next' ? 1 : 0) : (L.dir === 'next' ? 0 : 1);
+    if (complete && L.dir === 'next') setPage(L.p, { user: true });
+    const dur = Math.round(Math.min(520, Math.max(160, (Math.abs(to - L.t) * L.W) / Math.max(0.8, vel))));
+    const from = leafFrames(L, L.t), end = leafFrames(L, to);
+    const o = { duration: dur, easing: complete ? 'cubic-bezier(.25,.6,.3,1)' : 'cubic-bezier(.3,.7,.4,1)', fill: 'forwards' };
+    L.anims = ['A', 'P', 'F'].map((k) => L[k].animate([{ transform: from[k] }, { transform: end[k] }], o));
+    L.anims.push(L.S.animate([{ transform: from.S, opacity: shadowOp(L.t) }, { transform: end.S, opacity: 0 }], o));
+    L.done = () => { if (complete && L.dir === 'prev') setPage(L.p, { user: true }); else if (!complete && L.dir === 'next') c.style.transform = `translateX(${-st.page * st.stride}px)`; };
+    L.anims[0].finished.then(() => { if (leaf === L) endFlip(); }).catch(() => {});
+    setTimeout(() => { if (leaf === L) endFlip(); }, dur + 400); // rede de segurança (WebKit pode não concluir a animação)
+  }
+  function flipTo(p, dir) {
+    endFlip();
+    p = Math.min(Math.max(0, p), st.pages - 1);
+    if (p === st.page) return;
+    if (!flipOK()) { setPage(p, { user: true }); return; }
+    try { leafSettle(leafBegin(dir, p), true, 0.8); } catch { endFlip(); setPage(p, { user: true }); }
   }
 
   function restore(frac) {
@@ -241,8 +258,9 @@ async function start(root, bookId) {
     slider.value = String(Math.round(p * 1000));
     const entry = [...epub.toc].reverse().find((t) => t.spine <= st.idx);
     chapterLabel.textContent = entry ? entry.label : `Capítulo ${st.idx + 1}`;
-    status.textContent = `${chapterLabel.textContent} · ${paged() ? `pág. ${st.page + 1}/${st.pages} · ` : ''}${Math.floor(p * 100)}%`;
+    goBtn.textContent = `${chapterLabel.textContent} · ${paged() ? `pág. ${st.page + 1}/${st.pages} · ` : ''}${Math.floor(p * 100)}%`;
     updateBookmarkBtn();
+    if (!goPanel.hidden) syncGoto();
     if (st.dirty) scheduleSave();
   }
 
@@ -285,20 +303,22 @@ async function start(root, bookId) {
     else if (st.idx > 0) openChapter(st.idx - 1, 'end').then(() => { st.dirty = true; update(); });
   };
 
-  slider.addEventListener('change', () => {
-    const target = (Number(slider.value) / 1000) * epub.totalWeight;
+  // posição do livro (0..1000) -> capítulo + fração dentro dele
+  function permilleToPos(pm) {
+    const target = (pm / 1000) * epub.totalWeight;
     let acc = 0, i = 0;
     for (; i < epub.weights.length - 1; i++) { if (acc + epub.weights[i] > target) break; acc += epub.weights[i]; }
-    st.dirty = true;
-    openChapter(i, Math.min(0.999, (target - acc) / epub.weights[i])).then(() => { st.dirty = true; update(); });
-  });
+    return { i, frac: Math.min(0.999, (target - acc) / epub.weights[i]) };
+  }
+  const goPermille = (pm) => { const { i, frac } = permilleToPos(pm); st.dirty = true; return openChapter(i, frac).then(() => { st.dirty = true; update(); }); };
+  slider.addEventListener('change', () => goPermille(Number(slider.value)));
 
   /* ---------- controles ---------- */
   function showChrome(on) { st.chromeOn = on; reader.classList.toggle('chrome-off', !on); if (!on) closePanels(); }
   const hideChrome = () => { if (st.chromeOn && panelsClosed()) showChrome(false); }; // nunca esconde com painel de ajustes aberto
   function closePanels() {
-    tocPanel.hidden = setPanel.hidden = annPanel.hidden = true;
-    moreBtn.setAttribute('aria-expanded', 'false'); setBtn.setAttribute('aria-expanded', 'false');
+    tocPanel.hidden = setPanel.hidden = annPanel.hidden = goPanel.hidden = true;
+    goBtn.setAttribute('aria-expanded', 'false'); moreBtn.setAttribute('aria-expanded', 'false'); setBtn.setAttribute('aria-expanded', 'false');
   }
   function togglePanel(panel, btn, build) {
     const open = panel.hidden;
@@ -307,8 +327,48 @@ async function start(root, bookId) {
   }
   const openToc = () => togglePanel(tocPanel, moreBtn, buildToc), openNotes = () => togglePanel(annPanel, moreBtn, buildAnnPanel);
   chapterLabel.addEventListener('click', openToc);
+
+  /* ---------- "Ir para": barra de posição para achar qualquer página sem ficar virando ---------- */
+  let go = null; // referências dos controles do painel (atualizadas por syncGoto)
+  const tocEntry = (spine) => [...epub.toc].reverse().find((t) => t.spine <= spine);
+  function buildGoto() {
+    const info = h('p', { class: 'go-info', 'aria-live': 'polite' });
+    const big = h('input', { type: 'range', min: 0, max: 1000, step: 1, value: Math.round(overall() * 1000), 'aria-label': 'Posição no livro' });
+    const pgIn = h('input', { type: 'number', inputmode: 'numeric', min: 1, class: 'pg-input', 'aria-label': 'Página no capítulo' });
+    const pgOf = h('span', { class: 'go-of' });
+    const pgSl = h('input', { type: 'range', min: 1, step: 1, 'aria-label': 'Página no capítulo' });
+    const pgRow = h('div', { class: 'go-pages' }, h('div', { class: 'go-line' }, h('span', {}, 'Página do capítulo'), h('span', { class: 'go-num' }, pgIn, pgOf)), pgSl);
+    const back = h('button', { type: 'button', class: 'btn', hidden: !st.back, onclick: () => { const b = st.back; st.back = null; back.hidden = true; if (b) openChapter(b.idx, b.frac).then(() => { st.dirty = true; update(); }); } }, 'Voltar onde estava');
+    const remember = () => { if (!st.back) { st.back = { idx: st.idx, frac: fracNow() }; back.hidden = false; } };
+    big.addEventListener('input', () => { const { i } = permilleToPos(Number(big.value)); const e = tocEntry(i); info.textContent = `${e ? e.label : `Capítulo ${i + 1}`} · ${Math.floor(Number(big.value) / 10)}%`; });
+    big.addEventListener('change', () => { remember(); goPermille(Number(big.value)); });
+    const toPage = (n) => { n = Math.min(st.pages, Math.max(1, Math.round(Number(n)) || 1)); remember(); st.dirty = true; setPage(n - 1, { user: true }); update(); };
+    pgSl.addEventListener('input', () => { pgIn.value = pgSl.value; });
+    pgSl.addEventListener('change', () => toPage(pgSl.value));
+    pgIn.addEventListener('change', () => toPage(pgIn.value));
+    pgIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); pgIn.blur(); } });
+    go = { info, big, pgIn, pgOf, pgSl, pgRow };
+    goPanel.replaceChildren(h('div', { class: 'r-panel-head' }, h('h2', {}, 'Ir para')), info, big, pgRow, h('div', { class: 'view-actions' }, back, h('button', { type: 'button', class: 'btn', onclick: openToc }, 'Ver sumário')));
+    syncGoto();
+  }
+  function syncGoto() {
+    if (!go || goPanel.hidden && go.synced) return;
+    const e = tocEntry(st.idx), p = overall();
+    go.info.textContent = `${e ? e.label : `Capítulo ${st.idx + 1}`} · ${Math.floor(p * 100)}%`;
+    if (document.activeElement !== go.big) go.big.value = String(Math.round(p * 1000));
+    go.pgRow.hidden = !paged();
+    if (paged()) {
+      go.pgSl.max = go.pgIn.max = String(st.pages);
+      go.pgOf.textContent = `de ${st.pages}`;
+      if (document.activeElement !== go.pgIn && document.activeElement !== go.pgSl) go.pgIn.value = go.pgSl.value = String(st.page + 1);
+    }
+    go.synced = true;
+  }
+  const openGoto = () => togglePanel(goPanel, goBtn, buildGoto);
+  goBtn.addEventListener('click', (e) => { e.stopPropagation(); openGoto(); });
   setBtn.addEventListener('click', () => togglePanel(setPanel, setBtn, buildSettings));
   moreBtn.addEventListener('click', () => menu(moreBtn, [
+    { label: 'Ir para página…', icon: 'sliders', onClick: openGoto },
     { label: 'Sumário', icon: 'list', onClick: openToc },
     { label: 'Marcações e anotações', icon: 'note', onClick: openNotes },
     ...(reader.requestFullscreen ? [{ label: document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia', icon: 'maximize', onClick: () => { if (document.fullscreenElement) document.exitFullscreen?.(); else (reader.requestFullscreen?.() || Promise.reject()).catch(() => toast('Este navegador não permitiu tela cheia.', 'error')); } }] : []),
@@ -425,6 +485,7 @@ async function start(root, bookId) {
   const dots = colorDots, sbBtn = barButton;
 
   doc.addEventListener('selectionchange', () => {
+    if (drag && !doc.getSelection().isCollapsed) cancelDrag(); // texto sendo selecionado: devolve a folha
     clearTimeout(selT);
     selT = setTimeout(() => {
       const sel = doc.getSelection();
@@ -512,7 +573,7 @@ async function start(root, bookId) {
     else if (paged() && prefs.taps !== 'off' && x > 0.72) R();
     else showChrome(!st.chromeOn);
   }
-  const panelsClosed = () => tocPanel.hidden && setPanel.hidden && annPanel.hidden;
+  const panelsClosed = () => tocPanel.hidden && setPanel.hidden && annPanel.hidden && goPanel.hidden;
   const next2 = () => { if (st.idx < epub.spine.length - 1) openChapter(st.idx + 1, 0).then(() => { st.dirty = true; update(); }); };
   doc.addEventListener('click', onClick);
 
@@ -521,8 +582,34 @@ async function start(root, bookId) {
   const pt = (e) => e.changedTouches[0];
   // Dedo: o próprio touchend decide entre deslizar (vira página) e tocar (zonas/links/marcações). No iOS o 'click' não é entregue de forma
   // confiável a elementos não interativos dentro do iframe, por isso o toque não depende dele; o click fica só para mouse/caneta.
-  doc.addEventListener('touchstart', (e) => { t0 = e.touches.length === 1 ? { x: pt(e).clientX, y: pt(e).clientY, t: Date.now() } : null; }, { passive: true });
+  let drag = null; // arrasto em andamento: { L: folha, x0, pts }
+  doc.addEventListener('touchstart', (e) => { if (leaf) endFlip(); drag = null; t0 = e.touches.length === 1 ? { x: pt(e).clientX, y: pt(e).clientY, t: Date.now() } : null; }, { passive: true });
+  doc.addEventListener('touchmove', (e) => {
+    if (!t0) return;
+    if (e.touches.length !== 1) { cancelDrag(); t0 = null; return; } // pinça: não vira página
+    const q = e.touches[0], dx = q.clientX - t0.x, dy = q.clientY - t0.y;
+    if (!drag) {
+      if (!flipOK() || Math.abs(dx) < 10 || Math.abs(dx) < Math.abs(dy) * 1.3 || !doc.getSelection().isCollapsed) return; // seleção de texto não vira página
+      const dir = dx < 0 ? 'next' : 'prev', p = st.page + (dir === 'next' ? 1 : -1);
+      if (p < 0 || p >= st.pages) return; // limite do capítulo: o deslize comum (touchend) cuida da troca de capítulo
+      try { drag = { L: leafBegin(dir, p), x0: q.clientX, pts: [] }; } catch { endFlip(); return; }
+      st.dirty = true; hideChrome();
+    }
+    if (e.cancelable) e.preventDefault();
+    const L = drag.L, d = Math.max(0, L.dir === 'next' ? drag.x0 - q.clientX : q.clientX - drag.x0), fr = Math.min(1, d / (L.W * FOLD_RANGE));
+    leafSet(L, L.dir === 'next' ? fr : 1 - fr);
+    drag.pts.push({ x: q.clientX, t: e.timeStamp }); if (drag.pts.length > 6) drag.pts.shift();
+  }, { passive: false });
+  function cancelDrag() { if (!drag) return; const D = drag; drag = null; if (leaf === D.L) leafSettle(D.L, false, 0); }
+  function finishDrag(D, endT) {
+    const L = D.L, last = D.pts[D.pts.length - 1], recent = D.pts.filter((q) => last && last.t - q.t <= 120);
+    let vel = 0; // px/ms a favor da virada, só se o dedo ainda se movia ao soltar
+    if (last && endT - last.t < 100 && recent.length >= 2 && last.t > recent[0].t) vel = (L.dir === 'next' ? recent[0].x - last.x : last.x - recent[0].x) / (last.t - recent[0].t);
+    const prog = L.dir === 'next' ? L.t : 1 - L.t;
+    leafSettle(L, prog > 0.5 ? vel > -0.35 : (vel > 0.35 && prog > 0.04), Math.abs(vel));
+  }
   doc.addEventListener('touchend', (e) => {
+    if (drag) { const D = drag; drag = null; t0 = null; gestureAt = Date.now(); if (e.cancelable) e.preventDefault(); finishDrag(D, e.timeStamp); return; }
     const g = t0; t0 = null;
     if (!g) return;
     const p = pt(e), dx = p.clientX - g.x, dy = p.clientY - g.y, dt = Date.now() - g.t;
@@ -533,7 +620,7 @@ async function start(root, bookId) {
       onClick({ synthetic: true, target: e.target, clientX: p.clientX, preventDefault() {} });
     }
   }, { passive: false });
-  doc.addEventListener('touchcancel', () => { t0 = null; }, { passive: true });
+  doc.addEventListener('touchcancel', () => { cancelDrag(); t0 = null; }, { passive: true });
 
   let wheelLock = 0;
   doc.addEventListener('wheel', (e) => {
@@ -545,6 +632,7 @@ async function start(root, bookId) {
     if (document.querySelector('dialog[open]')) return; // diálogos tratam o próprio teclado
     if (e.target.matches?.('input[type=text],textarea')) return;
     const k = e.key;
+    if (k !== 'Escape' && e.target.matches?.('input[type=range],input[type=number]')) return; // setas movem a barra, não viram página
     if (k === 'Escape') { if (!panelsClosed()) closePanels(); else location.hash = backHash; return; }
     if (e.target.closest?.('button,select,input') && (k === ' ' || k === 'Enter')) return;
     if (k === 'ArrowRight' || k === 'PageDown' || (k === ' ' && !e.shiftKey)) { e.preventDefault(); next(); }

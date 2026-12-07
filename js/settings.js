@@ -15,7 +15,7 @@ const mq = window.matchMedia('(prefers-color-scheme: dark)');
 export function applyTheme(pref = cache.theme) {
   const dark = pref === 'dark' || (pref === 'auto' && mq.matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#111518' : '#F6F9FB');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0F1A20' : '#F6F4EF');
 }
 /** Escala da interface, contraste, movimento e tamanho das capas. */
 export function applyAppearance() {
