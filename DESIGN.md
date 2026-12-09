@@ -40,7 +40,8 @@ Capas 1–3px; botões 6px; campos 4px; diálogos 8–10px; **sem sombras** (exc
 Traço único de 2px, sem preenchimento (`js/ui.js`). Ícones decorativos foram retirados dos títulos de seção e das pílulas. Marcador de favorito = fita azul no canto da capa.
 
 ## 7. Componentes e composição por aba
-- **Navegação**: inferior (celular) → trilho (≥600) → lateral com nome (≥1100). Item ativo = filete azul (3px) + texto em negrito; sem pílula.
+- **Navegação (celular)**: cápsula flutuante de vidro azul fosco, afastada das bordas (`backdrop-filter`, fundo `--nav-bg` rgba(220,232,236,.78), borda branca translúcida `--nav-line`, reflexos claros nas extremidades), com as quatro abas — Início, Biblioteca, Estatísticas, Ajustes — em quatro colunas idênticas (`grid` `minmax(0,1fr)`). Ícones e textos #365568; aba ativa #193B4B sobre destaque de vidro azul (`--nav-hi`, a partir do #6DA5C0) que desliza na mesma grade. Sem `backdrop-filter` o fundo fica quase opaco. Oculta no leitor; respeita `env(safe-area-inset-bottom)`.
+- **Navegação (≥600px)**: trilho lateral (≥1100: com nomes) com as mesmas quatro abas; item ativo = filete azul de 3px.
 - **Início**: saudação em itálico + destaque grande do livro atual (capa 128px, título serifado, barra fina), meta do dia como linha de texto, prateleiras horizontais, coleções/categorias como lista de texto sublinhada.
 - **Biblioteca**: título, abas em texto com sublinhado, busca em linha única, ordenação discreta, filtros em caixa de 4px (selecionado = tinta), capas uniformes 2:3 com lombada, título serifado + autor em caixa-alta, ⋮ fora da capa, seções por categoria com filete.
 - **Estatísticas**: números grandes em serifa, rótulos pequenos em caixa-alta, um gráfico de barras, anel de meta reduzido, sem cartões.
