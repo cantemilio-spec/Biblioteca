@@ -71,7 +71,50 @@ function buildItems(rows) {
     const sn = ul.snap;
     items.push({ key, source: sn.source || 'local', cfg: CFG[sn.source] || null, catalog: null, book: null, ghost: true, title: sn.title || '', author: sn.author || '', categoria: sn.categoria || '', genre: sn.genre || '', cover: sn.cover || null, format: sn.format || 'epub', pending: true, order: order++, added: ul.shelfAt || 0 });
   }
-  return items;
+  return dedupeAcrossSources(items);
+}
+
+/* ---------- mesma obra em fontes diferentes ---------- */
+// O mesmo livro pode estar no catálogo do GitHub (acervo/clássicos/literatura) e também na nuvem (estante, vinda da API). Aqui os dois viram um só.
+// Regras conservadoras: só junta obras de FONTES DIFERENTES, com o mesmo título-base e autor compatível. Nunca esconde um livro que o leitor já baixou,
+// favoritou ou colocou na estante pessoal. Dentro da mesma fonte nada é tocado (ex.: volumes de uma série com o mesmo título).
+const AUTHOR_STOP = new Set(['de', 'da', 'do', 'dos', 'das', 'e', 'autor', 'desconhecido', 'anonimo', 'unknown', 'varios']);
+const SRC_RANK = { adamastor: 0, acervo: 1, literatura: 2, estante: 3 };
+function baseTitle(title) {
+  let t = String(title || '').trim();
+  if (!/\s/.test(t) && t.includes('-')) { // título em forma de nome de arquivo ("a-viuvinha-xyz-gb-abc123")
+    const k = t.split('-'), g = k.indexOf('gb');
+    t = (g > 1 ? k.slice(0, g - 1) : k).join(' ');
+  }
+  t = t.split(/\s[–—-]\s|:\s/)[0]; // tira subtítulo e " – Autor"
+  return norm(t).replace(/[^a-z0-9]+/g, ' ').trim();
+}
+const authorTokens = (a) => norm(a).split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !AUTHOR_STOP.has(w));
+function sameWork(x, y) {
+  if (x.source === y.source || !x.bt || x.bt !== y.bt || x.bt.length < 4) return false;
+  if (!x.at.length || !y.at.length) return true; // autor desconhecido de um dos lados
+  return x.at.some((w) => y.at.includes(w));
+}
+function dedupeAcrossSources(items) {
+  const engaged = (it) => !!it.book || !!getUL(it.key);
+  const info = items.filter((it) => !it.ghost).map((it) => ({ it, source: it.source, bt: baseTitle(it.title), at: authorTokens(it.author) }));
+  const byTitle = new Map();
+  for (const r of info) { if (!r.bt) continue; (byTitle.get(r.bt) || byTitle.set(r.bt, []).get(r.bt)).push(r); }
+  const drop = new Set();
+  for (const grp of byTitle.values()) {
+    if (grp.length < 2) continue;
+    grp.sort((p, q) => (engaged(q.it) - engaged(p.it)) || ((SRC_RANK[p.source] ?? 9) - (SRC_RANK[q.source] ?? 9)) || (p.it.order - q.it.order));
+    for (let i = 0; i < grp.length; i++) {
+      if (drop.has(grp[i].it)) continue;
+      for (let j = i + 1; j < grp.length; j++) {
+        const keep = grp[i], dup = grp[j];
+        if (drop.has(dup.it) || engaged(dup.it) || !sameWork(keep, dup)) continue;
+        if (!keep.it.cover && dup.it.cover) keep.it.cover = dup.it.cover; // não perde a capa da cópia descartada
+        drop.add(dup.it);
+      }
+    }
+  }
+  return drop.size ? items.filter((it) => !drop.has(it)) : items;
 }
 
 /* ---------- estado pessoal ---------- */
