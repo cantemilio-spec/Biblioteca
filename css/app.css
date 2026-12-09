@@ -15,20 +15,20 @@ button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 /* Layout: barra de navegação inferior (celular) → trilho lateral (tablet) → menu lateral expandido (desktop) */
 #app { display: flex; flex-direction: column-reverse; min-height: 100dvh; }
 main { flex: 1; min-width: 0; padding: calc(12px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(96px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); max-width: 1240px; width: 100%; margin: 0 auto; outline: none; position: relative; }
-.nav { position: fixed; inset: auto 0 0 0; display: flex; justify-content: space-around; background: var(--bg); border-top: 1px solid var(--border); padding: 8px max(4px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left)); z-index: 20; }
+.nav { display: flex; z-index: 20; background: var(--bg); }
 .nav .brand { display: none; }
 .nav a { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; min-height: 56px; color: var(--text-2); text-decoration: none; font-size: .6875rem; font-weight: 500; letter-spacing: .02em; position: relative; }
 .nav .ind { display: grid; place-items: center; height: 32px; }
 .nav .lbl { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .nav a[aria-current="page"] { color: var(--text); font-weight: 700; }
-.nav a[aria-current="page"]::before { content: ""; position: absolute; top: -9px; left: 50%; width: 32px; margin-left: -16px; height: 3px; background: var(--primary); }
 @media (min-width: 600px) {
   #app { flex-direction: row; }
   .nav { position: sticky; top: 0; inset: auto; height: 100dvh; width: 88px; flex: none; flex-direction: column; justify-content: flex-start; align-items: center; gap: 12px; padding: 20px 6px; background: var(--bg); border-top: 0; border-right: 1px solid var(--border); }
   .nav .brand { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 12px; }
   .nav .brand span { display: none; }
   .nav a { flex: none; width: 76px; min-height: 0; padding: 6px 0; }
-  .nav a[aria-current="page"]::before { top: 0; left: 0; margin: 0; width: 3px; height: 100%; }
+  .nav a[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: var(--primary); }
+  .nav-pill { display: contents; }
   main { padding: 24px max(24px, env(safe-area-inset-right)) 120px 24px; }
 }
 @media (min-width: 1100px) {
@@ -431,3 +431,33 @@ a.chip { text-decoration: none; }
 .stat strong { font-size: 1.75rem; line-height: 1.1; }
 .ring { width: 104px; height: 104px; }
 a.btn { text-decoration: none; }
+
+
+/* Navegação inferior (celular): cápsula flutuante de vidro azul fosco, afastada das bordas, com as quatro abas de sempre. Em telas ≥600px continua o menu lateral.
+   Quatro colunas idênticas (grid minmax(0,1fr)): nenhum rótulo consegue alargar uma aba e empurrar as outras. O destaque é um item da MESMA grade (coluna 1, deslocado
+   em múltiplos de 100% da própria largura), então fica alinhado à aba por construção, sem depender de cálculos de largura. */
+@media (max-width: 599px) {
+  .nav { position: fixed; inset: auto 0 0 0; justify-content: center; padding: 0 max(18px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left)); background: none; pointer-events: none; }
+  .nav::before { content: ""; position: absolute; inset: -26px 0 0 0; background: linear-gradient(to bottom, transparent, var(--bg) 78%); z-index: -1; pointer-events: none; }
+  .nav .brand { display: none; }
+  .nav-pill { pointer-events: auto; position: relative; flex: 1 1 auto; max-width: 420px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: 54px; padding: 5px; border-radius: 34px; isolation: isolate;
+    background: var(--nav-bg); border: 1px solid var(--nav-line);
+    -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+    box-shadow: 0 8px 26px rgba(31, 64, 82, .20), 0 1px 3px rgba(31, 64, 82, .14), inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 -1px 0 rgba(255, 255, 255, .25); }
+  .nav-pill::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0; /* reflexos discretos nas extremidades */
+    background: linear-gradient(100deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0) 15%, rgba(255, 255, 255, 0) 85%, rgba(255, 255, 255, .38)); }
+  .nav-pill::before { content: ""; grid-column: 1; grid-row: 1; position: relative; z-index: 0; border-radius: 29px; background: var(--nav-hi); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), inset 0 0 0 1px rgba(255, 255, 255, .22); opacity: 0; transform: translateX(calc(var(--i, 0) * 100%)); transition: transform .24s var(--ease), opacity .15s var(--ease); }
+  .nav-pill[data-i="0"]::before { --i: 0; opacity: 1; } .nav-pill[data-i="1"]::before { --i: 1; opacity: 1; } .nav-pill[data-i="2"]::before { --i: 2; opacity: 1; } .nav-pill[data-i="3"]::before { --i: 3; opacity: 1; }
+  .nav-pill > a { grid-row: 1; position: relative; z-index: 1; min-width: 0; width: auto; min-height: 0; justify-content: center; align-items: center; text-align: center; gap: 3px; padding: 0; border-radius: 29px; color: var(--nav-fg); font-weight: 600; letter-spacing: .01em; -webkit-tap-highlight-color: transparent; transition: color .15s var(--ease); }
+  .nav-pill > a:nth-child(1) { grid-column: 1; } .nav-pill > a:nth-child(2) { grid-column: 2; } .nav-pill > a:nth-child(3) { grid-column: 3; } .nav-pill > a:nth-child(4) { grid-column: 4; }
+  .nav-pill > a .ind { width: 100%; height: 26px; display: grid; place-items: center; }
+  .nav-pill > a .lbl { width: 100%; line-height: 1.15; text-align: center; }
+  .nav a[aria-current="page"] { color: var(--nav-on); font-weight: 600; }
+  .nav a:focus-visible { outline-offset: -3px; }
+  main { padding-bottom: calc(108px + env(safe-area-inset-bottom)); }
+  .fab { bottom: calc(96px + env(safe-area-inset-bottom)); }
+}
+/* Sem backdrop-filter (navegadores antigos): fundo quase opaco para manter o texto legível */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  @media (max-width: 599px) { .nav-pill { background: rgba(226, 236, 239, .97); } }
+}
