@@ -40,7 +40,7 @@ Capas 1–3px; botões 6px; campos 4px; diálogos 8–10px; **sem sombras** (exc
 Traço único de 2px, sem preenchimento (`js/ui.js`). Ícones decorativos foram retirados dos títulos de seção e das pílulas. Marcador de favorito = fita azul no canto da capa.
 
 ## 7. Componentes e composição por aba
-- **Navegação (celular)**: cápsula flutuante de vidro azul fosco, afastada das bordas (`backdrop-filter`, fundo `--nav-bg` rgba(220,232,236,.78), borda branca translúcida `--nav-line`, reflexos claros nas extremidades), com as quatro abas — Início, Biblioteca, Estatísticas, Ajustes — em quatro colunas idênticas (`grid` `minmax(0,1fr)`). Ícones e textos #365568; aba ativa #193B4B sobre destaque de vidro azul (`--nav-hi`, a partir do #6DA5C0) que desliza na mesma grade. Sem `backdrop-filter` o fundo fica quase opaco. Oculta no leitor; respeita `env(safe-area-inset-bottom)`.
+- **Navegação (celular)**: barra fixa, plana e editorial — mesmo fundo do app (`--bg`), linha superior de 1px (`--nav-line`), sem vidro, sombra ou cápsula. Quatro abas (Início, Biblioteca, Estatísticas, Ajustes) em quatro colunas idênticas (`grid` `minmax(0,1fr)`), ícones lineares finos (traço 1,6) e rótulo pequeno abaixo. Inativo: cinza-azulado (`--nav-fg`); ativo: #6DA5C0 (`--nav-on`) com um traço de 2px no topo, centrado na aba, que desliza na mesma grade. Oculta no leitor; respeita `env(safe-area-inset-bottom)`.
 - **Navegação (≥600px)**: trilho lateral (≥1100: com nomes) com as mesmas quatro abas; item ativo = filete azul de 3px.
 - **Início**: saudação em itálico + destaque grande do livro atual (capa 128px, título serifado, barra fina), meta do dia como linha de texto, prateleiras horizontais, coleções/categorias como lista de texto sublinhada.
 - **Biblioteca**: título, abas em texto com sublinhado, busca em linha única, ordenação discreta, filtros em caixa de 4px (selecionado = tinta), capas uniformes 2:3 com lombada, título serifado + autor em caixa-alta, ⋮ fora da capa, seções por categoria com filete.
@@ -57,3 +57,5 @@ Alvos de toque ≥ 40–44px (testado). Contrastes da seção 2. Foco visível 2
 
 ## 10. O que não muda
 Rotas, IndexedDB, API/Worker/R2, leitor EPUB/PDF (apenas herda tokens), importação, capas, coleções, metas. Nomes de classes usados por testes e scripts (`.book`, `.chip`, `.lib-tabs`, `.cg-*`, `.imp-*`).
+
+- **Transições e microinterações**: só `transform`/`opacity`, 140–280ms, curva `--ease`. Páginas: entrada com fade + deslocamento de 14px (10px entre abas da Biblioteca) no sentido da navegação (`--dx`, calculado em `js/main.js`); a página anterior esmaece numa cópia estática; a rolagem de cada rota é lembrada. Abas da Biblioteca: traço deslizante (`.tab-ind`). Capa tocada → leitor: a capa cresce e esmaece. Menus e janelas saem com animação; favoritar faz a estrela "aparecer"; botões, cartões e abas respondem ao toque. Com movimento reduzido (sistema ou Ajustes) tudo é desligado.

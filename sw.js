@@ -1,5 +1,5 @@
 // Service worker: apenas o "shell" do app (mesma origem). Livros ficam no IndexedDB, nunca em cache público.
-const CACHE = 'bd-shell-v54';
+const CACHE = 'bd-shell-v56';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icons/boto.png', 'icons/apple-touch-icon.png',
   'fonts/newsreader.woff', 'fonts/newsreader-italic.woff', 'fonts/sourcesans3.woff', 'css/theme.css', 'css/app.css', 'css/reader.css',
