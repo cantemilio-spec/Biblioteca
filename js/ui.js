@@ -78,7 +78,13 @@ export function toast(message, kind = 'info') {
 
 export function modal({ title, body, actions = [], wide = false, onClose }) {
   const dlg = h('dialog', { class: `modal${wide ? ' wide' : ''}`, 'aria-label': title });
-  const close = () => { if (dlg.open) dlg.close(); };
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.motion === 'reduce';
+  const close = () => { // saída suave (~170ms) antes de fechar de verdade; com movimento reduzido fecha na hora
+    if (!dlg.open || dlg.classList.contains('out')) return;
+    if (calm) { dlg.close(); return; }
+    dlg.classList.add('out'); setTimeout(() => { if (dlg.open) dlg.close(); }, 170);
+  };
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); close(); }); // Esc também sai com a animação
   dlg.append(
     h('header', {}, h('h2', {}, title), h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Fechar', onclick: close }, icon('close'))),
     h('div', { class: 'modal-body' }, body),
@@ -121,7 +127,8 @@ export function menu(anchor, items, { x, y, title } = {}) {
   const close = (restore = true) => {
     if (closed) return; closed = true;
     document.removeEventListener('keydown', onKey, true);
-    back.remove();
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.motion === 'reduce') back.remove();
+    else { back.classList.add('out'); setTimeout(() => back.remove(), sheet ? 210 : 140); } // sai suavemente; já não recebe toques
     if (restore) anchor?.isConnected && anchor.focus?.({ preventScroll: true });
   };
   const btns = [];

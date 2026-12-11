@@ -119,6 +119,7 @@ function dedupeAcrossSources(items) {
 
 /* ---------- estado pessoal ---------- */
 const progressOf = (it) => it.book?.progress || 0;
+let favPop = null; // livro recém-favoritado: a estrela da capa aparece com um pequeno "pop"
 const isFav = (it) => (it.book ? !!it.book.favorite : !!getUL(it.key)?.fav);
 function shelfOf(it) {
   const s = getUL(it.key)?.shelf;
@@ -214,7 +215,7 @@ async function mountHub(root, tab) {
       const cur = await db.get('books', it.book.id);
       if (cur) { await db.put('books', { ...cur, favorite: v, updatedAt: Date.now() }); it.book = { ...it.book, favorite: v }; }
     } else await patchUL(it.key, { fav: v || undefined }, snapOf(it));
-    touch(it); render();
+    favPop = v ? it.key : null; touch(it); render(); setTimeout(() => { favPop = null; }, 400);
     toast(v ? 'Adicionado aos favoritos.' : 'Removido dos favoritos.');
   }
 
@@ -334,7 +335,7 @@ async function mountHub(root, tab) {
       onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(it); } },
     },
     h('div', { class: 'cover-wrap' }, cover,
-      isFav(it) ? h('span', { class: 'fav-badge', title: 'Favorito' }, icon('star', 14)) : null,
+      isFav(it) ? h('span', { class: `fav-badge${favPop === it.key ? ' pop' : ''}`, title: 'Favorito' }, icon('star', 14)) : null,
       pct ? h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })) : null,
       isBusy ? h('div', { class: 'cl-busy', role: 'status' }, 'Baixando…') : null),
     h('div', { class: 'meta' },

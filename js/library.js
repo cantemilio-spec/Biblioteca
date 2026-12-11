@@ -1,6 +1,7 @@
 import { h, icon, toast, modal, confirmDialog, menu, bimg } from './ui.js';
 import { libTabs, isCatalogBook } from './lib-tabs.js';
 import * as db from './db.js';
+let favPop = null; // livro recém-favoritado: a estrela aparece com um pequeno "pop"
 import { getSetting, setSetting } from './settings.js';
 import { listCollections, openCollectionPicker } from './collections.js';
 import { importFiles, replaceFile } from './importer.js';
@@ -81,6 +82,7 @@ export function mountLibrary(root, { onlyFavorites = false, home = false } = {})
 
   async function toggleFavorite(book) {
     const cur = st.books.find((x) => x.id === book.id) || book;
+    favPop = cur.favorite ? null : cur.id; setTimeout(() => { favPop = null; }, 400);
     await db.put('books', { ...cur, favorite: !cur.favorite, updatedAt: Date.now() });
     await load();
   }
@@ -129,7 +131,7 @@ export function mountLibrary(root, { onlyFavorites = false, home = false } = {})
   /** Cartão de livro. `mode` força grade (usado nas linhas do Início). */
   function card(b, mode = st.view) {
     const sel = st.selected.has(b.id);
-    const fav = b.favorite ? h('span', { class: 'fav-badge', title: 'Favorito' }, icon('star', 14)) : null;
+    const fav = b.favorite ? h('span', { class: `fav-badge${favPop === b.id ? ' pop' : ''}`, title: 'Favorito' }, icon('star', 14)) : null;
     const check = st.selecting ? h('span', { class: `check${sel ? ' on' : ''}`, 'aria-hidden': 'true' }, sel ? icon('check', 14) : null) : null;
     const prog = setPct(progressBar(b), b);
     const el = h('article', {

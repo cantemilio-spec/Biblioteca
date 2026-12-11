@@ -48,6 +48,61 @@ function setNavActive(id) {
 let cleanup = null;
 let routeToken = 0;
 let enterT = 0;
+let prev = null; // rota anterior: { seg, nav, hash }
+const scrollMem = new Map(); // posição de rolagem por rota, para voltar exatamente onde estava
+const TAB_ORDER = ['todos', 'estante', 'categorias', 'favoritos', 'recentes'];
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.motion === 'reduce';
+const EASE = 'cubic-bezier(.2, 0, 0, 1)';
+
+// Capa tocada: guarda posição e aparência para a "continuidade" capa → leitor (só vale por alguns segundos)
+let tapped = null;
+document.addEventListener('click', (e) => {
+  const card = e.target.closest?.('article.book'); const cov = card?.querySelector('.cover');
+  if (!cov) { tapped = null; return; }
+  const r = cov.getBoundingClientRect();
+  tapped = r.width > 20 ? { t: Date.now(), r, node: cov.cloneNode(true) } : null;
+}, true);
+
+// Sentido do deslocamento: abas da barra seguem a ordem da barra; abas internas da Biblioteca seguem a ordem das abas; entrar numa subpágina avança, sair volta
+function direction(seg, nav) {
+  if (!prev) return 0;
+  if (prev.nav === nav) {
+    const a = TAB_ORDER.indexOf(prev.seg), b = TAB_ORDER.indexOf(seg);
+    if (a >= 0 && b >= 0) return a === b ? 0 : (b > a ? 10 : -10);
+    return prev.seg === nav ? 14 : -14;
+  }
+  const a = NAV.findIndex((n) => n.id === prev.nav), b = NAV.findIndex((n) => n.id === nav);
+  return b > a ? 14 : -14;
+}
+
+// A página que sai some suavemente: uma cópia estática (sem custo de layout) esmaece e desliza pouco, só com transform e opacity
+function fadeOutOld(main, dx) {
+  if (calm() || !main.firstElementChild || main.querySelectorAll('*').length > 2500) return;
+  const r = main.getBoundingClientRect();
+  const c = main.cloneNode(true);
+  c.removeAttribute('id'); c.removeAttribute('tabindex'); c.className = 'leave'; c.setAttribute('aria-hidden', 'true'); c.inert = true;
+  Object.assign(c.style, { position: 'fixed', top: `${r.top}px`, left: `${r.left}px`, width: `${r.width}px`, height: `${r.height}px`, margin: '0', overflow: 'hidden', pointerEvents: 'none', zIndex: '5' });
+  document.getElementById('app').append(c);
+  const done = () => c.remove();
+  try { c.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translate3d(${-dx * 0.6}px,0,0)` }], { duration: 160, easing: 'ease-out', fill: 'forwards' }).onfinish = done; } catch { done(); }
+  setTimeout(done, 400);
+}
+
+// Capa que "abre" no leitor: a capa tocada cresce a partir do lugar onde estava e esmaece enquanto o leitor aparece
+function coverOpen(info) {
+  if (calm() || !info?.node) return;
+  const { r, node } = info, vw = innerWidth, vh = innerHeight;
+  const s = Math.min((vw * 0.7) / r.width, (vh * 0.6) / r.height, 2.4);
+  const dx = vw / 2 - (r.left + r.width / 2), dy = vh * 0.46 - (r.top + r.height / 2);
+  node.removeAttribute('id');
+  Object.assign(node.style, { position: 'fixed', top: `${r.top}px`, left: `${r.left}px`, width: `${r.width}px`, height: `${r.height}px`, margin: '0', zIndex: '60', pointerEvents: 'none', transformOrigin: 'center', willChange: 'transform, opacity' });
+  node.setAttribute('aria-hidden', 'true');
+  document.body.append(node);
+  const done = () => node.remove();
+  try { node.animate([{ transform: 'none', opacity: 1 }, { transform: `translate3d(${dx}px,${dy}px,0) scale(${s})`, opacity: 0 }], { duration: 280, easing: EASE, fill: 'forwards' }).onfinish = done; } catch { done(); }
+  setTimeout(done, 700);
+}
+
 async function route() {
   // aceita '#biblioteca', '#ler-<id>' e o formato antigo '#/ler/<id>'
   const raw = location.hash.replace(/^#\/?/, '');
@@ -55,16 +110,30 @@ async function route() {
   const seg = cut < 0 ? raw : raw.slice(0, cut), arg = cut < 0 ? '' : raw.slice(cut + 1);
   const key = ROUTES[seg] ? seg : 'inicio';
   const token = ++routeToken;
-  setNavActive(ROUTES[key].navKey || key);
-  cleanup?.(); cleanup = null;
-  document.getElementById('app').classList.toggle('reading', !!ROUTES[key].fullscreen);
+  const nav = ROUTES[key].navKey || key, fs = !!ROUTES[key].fullscreen;
   const main = document.getElementById('main');
-  main.classList.remove('enter'); void main.offsetWidth; main.classList.add('enter'); // animação de entrada da aba (some sozinha, para não repetir em buscas/filtros)
-  clearTimeout(enterT); enterT = setTimeout(() => main.classList.remove('enter'), 900);
+  const dx = fs || prev?.fs ? 0 : direction(key, nav);
+  if (prev) scrollMem.set(prev.hash, window.scrollY); // posição da página que está saindo
+  if (prev && !fs && !prev.fs) fadeOutOld(main, dx);
+  if (fs && prev && !prev.fs && tapped && Date.now() - tapped.t < 6000) coverOpen(tapped);
+  tapped = null;
+  setNavActive(nav);
+  cleanup?.(); cleanup = null;
+  document.getElementById('app').classList.toggle('reading', fs);
+  window.scrollTo(0, 0);
+  main.style.setProperty('--dx', `${dx}px`);
+  main.classList.toggle('rd', fs || !!prev?.fs || dx === 0);
+  main.classList.remove('enter'); void main.offsetWidth; main.classList.add('enter'); // entrada: some sozinha (só os filhos diretos são animados, então buscas/filtros não repetem)
+  clearTimeout(enterT); enterT = setTimeout(() => main.classList.remove('enter'), 2500); // segurança caso a montagem demore
+  const hash = `${key}-${arg}`;
+  prev = { seg: key, nav, hash, fs };
   const result = (await ROUTES[key].mount(main, arg)) || null;
+  if (token === routeToken) { clearTimeout(enterT); enterT = setTimeout(() => main.classList.remove('enter'), 320); }
   if (token !== routeToken) { result?.(); return; } // o usuário já navegou para outra rota
   cleanup = result;
-  if (!ROUTES[key].fullscreen) main.focus({ preventScroll: true });
+  const y = scrollMem.get(hash);
+  if (!fs && y) { window.scrollTo(0, y); setTimeout(() => { if (token === routeToken && window.scrollY === 0) window.scrollTo(0, y); }, 280); } // volta para onde estava (conteúdo pode chegar um instante depois)
+  if (!fs) main.focus({ preventScroll: true });
 }
 
 async function boot() {
